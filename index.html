@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica de Cuestionarios — Ciudadanía e Identidad Digital II (2.º DAM)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-title">Ciudadanía e Identidad Digital II</span>
+        <span class="brand-badge">2.º DAM · Optativa</span>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Navegación principal">
+        <button type="button" class="nav-tab is-active" data-nav="dashboard" aria-current="page">Unidades</button>
+        <button type="button" class="nav-tab" data-nav="history">Historial</button>
+      </nav>
+
+      <div class="student-control">
+        <button type="button" id="open-profile-btn" class="student-pill" aria-haspopup="dialog">
+          <span class="student-dot" aria-hidden="true"></span>
+          <span id="header-student-name">Identificarse</span>
+          <span class="student-action">Cambiar alumno</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-shell">
+    <!-- Banner de error para protocolo file:// -->
+    <div id="file-protocol-alert" class="notice notice-error" hidden>
+      <strong>No se pudieron cargar los cuestionarios desde archivos locales.</strong>
+      <p>
+        Los navegadores bloquean las peticiones <code>fetch()</code> al abrir <code>index.html</code> directamente con <code>file://</code>.
+        Para uso normal ábrelo desde GitHub Pages o con un servidor local (<code>python -m http.server</code>), o selecciona aquí los ficheros JSON para probar ahora:
+      </p>
+      <div class="notice-actions">
+        <button type="button" id="local-json-btn" class="btn btn-secondary btn-sm">Cargar archivos ut01.json–ut03.json</button>
+        <input type="file" id="local-json-input" accept=".json,application/json" multiple hidden>
+      </div>
+      <p id="local-load-feedback" class="notice-status" hidden></p>
+    </div>
+
+    <!-- VISTA 1: PANEL PRINCIPAL / SELECCIÓN DE UNIDAD -->
+    <section id="view-dashboard" class="view-container view-wide" aria-labelledby="dashboard-title">
+      <div class="page-head">
+        <h1 id="dashboard-title">Práctica de cuestionarios por unidad</h1>
+        <p class="page-subtitle">Cada intento selecciona 20 preguntas al azar con el orden de respuestas mezclado.</p>
+      </div>
+
+      <!-- Barra de bienvenida inline si no hay alumno activo -->
+      <form id="inline-welcome-form" class="welcome-bar" hidden>
+        <div class="welcome-copy">
+          <label for="inline-student-input" class="welcome-label">Introduce tu nombre para guardar tus resultados en este equipo</label>
+          <p class="welcome-hint">Tu historial y estadísticas quedarán asociados a tu nombre en este navegador.</p>
+        </div>
+        <div class="welcome-inputs">
+          <input
+            type="text"
+            id="inline-student-input"
+            class="text-input"
+            placeholder="Ejemplo: Laura García"
+            maxlength="60"
+            autocomplete="name"
+            required
+          >
+          <button type="submit" class="btn btn-primary">Guardar nombre</button>
+        </div>
+      </form>
+
+      <!-- Ledger estructurado de unidades UT01 - UT03 -->
+      <section aria-labelledby="units-heading">
+        <div class="section-head">
+          <h2 id="units-heading" class="section-title">Unidades de trabajo</h2>
+          <span id="units-availability-note" class="section-note">Cargando cuestionarios...</span>
+        </div>
+        <div id="unit-ledger" class="unit-ledger" role="list"></div>
+      </section>
+
+      <!-- Franja de estadísticas del alumno -->
+      <section class="stats-section" aria-labelledby="dashboard-stats-heading">
+        <div class="section-head">
+          <h2 id="dashboard-stats-heading" class="section-title">Resumen de actividad</h2>
+          <button type="button" id="dashboard-to-history-btn" class="btn-link">Ver historial completo</button>
+        </div>
+
+        <div id="dashboard-stats-grid" class="metrics-strip">
+          <div class="metric-cell">
+            <span class="metric-label">Intentos completados</span>
+            <span id="stat-attempts" class="metric-value">0</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-label">Nota media</span>
+            <span id="stat-avg-grade" class="metric-value">—</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-label">Mejor nota</span>
+            <span id="stat-best-grade" class="metric-value">—</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-label">Porcentaje de acierto</span>
+            <span id="stat-accuracy" class="metric-value">—</span>
+          </div>
+        </div>
+
+        <div id="dashboard-unit-summary" class="unit-summary-strip" hidden></div>
+      </section>
+    </section>
+
+    <!-- VISTA 2: CUESTIONARIO ACTIVO -->
+    <section id="view-quiz" class="view-container view-quiz" aria-labelledby="quiz-unit-title" hidden>
+      <div class="quiz-statusbar">
+        <div class="quiz-unit-info">
+          <span id="quiz-unit-code" class="unit-badge">UT01</span>
+          <h1 id="quiz-unit-title" class="quiz-unit-name">Unidad</h1>
+        </div>
+        <div class="quiz-telemetry">
+          <span id="quiz-progress-text" class="telemetry-item">Pregunta 1 de 20</span>
+          <span class="telemetry-counters" aria-label="Marcador actual">
+            <span id="quiz-correct-count" class="counter-ok">0 aciertos</span>
+            <span id="quiz-wrong-count" class="counter-err">0 fallos</span>
+          </span>
+          <span id="quiz-timer" class="telemetry-timer" aria-label="Tiempo transcurrido">00:00</span>
+          <button type="button" id="quiz-exit-btn" class="btn btn-ghost btn-sm">Salir</button>
+        </div>
+      </div>
+
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="20" aria-valuenow="1" aria-labelledby="quiz-progress-text">
+        <div id="quiz-progress-fill" class="progress-fill"></div>
+      </div>
+
+      <article class="question-sheet">
+        <h2 id="quiz-question-text" class="question-prompt"></h2>
+
+        <div id="quiz-options" class="options-list" role="group" aria-label="Opciones de respuesta"></div>
+
+        <div id="quiz-feedback" class="feedback-box" aria-live="polite" hidden>
+          <div class="feedback-header">
+            <span id="quiz-feedback-status" class="feedback-status"></span>
+          </div>
+          <p id="quiz-feedback-explanation" class="feedback-explanation"></p>
+        </div>
+
+        <div class="quiz-actions">
+          <span class="keyboard-hint">Atajos: teclas 1 a 4 para responder, Intro para avanzar</span>
+          <button type="button" id="quiz-next-btn" class="btn btn-primary" hidden>Siguiente pregunta</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- VISTA 3: RESULTADOS Y REVISIÓN -->
+    <section id="view-results" class="view-container view-results" aria-labelledby="results-title" hidden>
+      <div class="results-header">
+        <div>
+          <div class="results-unit-row">
+            <span id="results-unit-code" class="unit-badge">UT01</span>
+            <span id="results-unit-name" class="results-unit-title"></span>
+            <span id="results-pb-badge" class="pb-badge" hidden>Nueva mejor marca personal</span>
+          </div>
+          <h1 id="results-title">Resultado del intento</h1>
+        </div>
+        <div class="results-actions">
+          <button type="button" id="results-repeat-btn" class="btn btn-primary">Repetir unidad</button>
+          <button type="button" id="results-home-btn" class="btn btn-secondary">Volver a unidades</button>
+        </div>
+      </div>
+
+      <div class="metrics-strip results-metrics">
+        <div class="metric-cell">
+          <span class="metric-label">Puntuación</span>
+          <span id="results-score" class="metric-value">0 / 20</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-label">Calificación</span>
+          <span id="results-grade" class="metric-value">0,0</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-label">Acierto</span>
+          <span id="results-percent" class="metric-value">0 %</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-label">Duración</span>
+          <span id="results-duration" class="metric-value">00:00</span>
+        </div>
+      </div>
+
+      <section class="review-section" aria-labelledby="review-heading">
+        <div class="section-head">
+          <h2 id="review-heading" class="section-title">Revisión de preguntas</h2>
+          <div class="filter-pills" role="group" aria-label="Filtrar revisión">
+            <button type="button" id="review-filter-all" class="filter-pill is-active">Todas (20)</button>
+            <button type="button" id="review-filter-wrong" class="filter-pill">Solo falladas (0)</button>
+          </div>
+        </div>
+        <div id="review-list" class="review-list"></div>
+      </section>
+    </section>
+
+    <!-- VISTA 4: HISTORIAL Y ESTADÍSTICAS -->
+    <section id="view-history" class="view-container view-wide" aria-labelledby="history-title" hidden>
+      <div class="page-head page-head-split">
+        <div>
+          <h1 id="history-title">Historial y estadísticas</h1>
+          <p id="history-student-subtitle" class="page-subtitle">Mostrando resultados guardados en este equipo.</p>
+        </div>
+        <div class="history-head-actions">
+          <button type="button" id="clear-history-btn" class="btn btn-danger-outline btn-sm" hidden>Borrar historial</button>
+        </div>
+      </div>
+
+      <div class="metrics-strip">
+        <div class="metric-cell">
+          <span class="metric-label">Intentos completados</span>
+          <span id="hist-stat-attempts" class="metric-value">0</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-label">Nota media</span>
+          <span id="hist-stat-avg" class="metric-value">—</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-label">Mejor nota</span>
+          <span id="hist-stat-best" class="metric-value">—</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-label">Porcentaje de acierto</span>
+          <span id="hist-stat-accuracy" class="metric-value">—</span>
+        </div>
+      </div>
+
+      <section class="history-block" aria-labelledby="mastery-heading">
+        <div class="section-head">
+          <h2 id="mastery-heading" class="section-title">Progreso por unidad</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Unidad</th>
+                <th class="num">Intentos</th>
+                <th class="num">Nota media</th>
+                <th class="num">Mejor nota</th>
+                <th class="num">Último intento</th>
+              </tr>
+            </thead>
+            <tbody id="mastery-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="history-block" aria-labelledby="attempts-heading">
+        <div class="section-head">
+          <h2 id="attempts-heading" class="section-title">Registro de intentos</h2>
+          <div class="filter-row">
+            <label for="history-unit-filter" class="filter-label">Unidad:</label>
+            <select id="history-unit-filter" class="select-input">
+              <option value="all">Todas las unidades</option>
+              <option value="ut01">UT01</option>
+              <option value="ut02">UT02</option>
+              <option value="ut03">UT03</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="attempts-empty" class="empty-state" hidden>
+          <p>Todavía no hay intentos registrados para esta selección.</p>
+          <button type="button" id="empty-to-units-btn" class="btn btn-primary btn-sm">Ir a unidades</button>
+        </div>
+
+        <div id="attempts-table-wrap" class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Fecha y hora</th>
+                <th>Unidad</th>
+                <th class="num">Aciertos</th>
+                <th class="num">Nota</th>
+                <th class="num">Duración</th>
+              </tr>
+            </thead>
+            <tbody id="attempts-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- DIÁLOGO DE PERFIL DE ALUMNO -->
+  <dialog id="profile-dialog" class="modal-dialog" aria-labelledby="profile-dialog-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="profile-dialog-title">Identificación del alumno</h2>
+        <button type="button" id="close-profile-btn" class="modal-close" aria-label="Cerrar ventana">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-desc">
+          Introduce tu nombre para recordar tus resultados e historial en este ordenador.
+          Si ya practicaste antes con el mismo nombre, se recuperarán tus estadísticas.
+        </p>
+
+        <form id="profile-form" class="profile-form">
+          <label for="profile-name-input" class="field-label">Nombre y apellidos</label>
+          <div class="profile-form-row">
+            <input
+              type="text"
+              id="profile-name-input"
+              class="text-input"
+              placeholder="Ejemplo: Laura García"
+              maxlength="60"
+              autocomplete="name"
+              required
+            >
+            <button type="submit" class="btn btn-primary">Guardar nombre</button>
+          </div>
+          <p id="profile-form-error" class="form-error" hidden></p>
+        </form>
+
+        <div id="saved-profiles-block" class="saved-profiles-block" hidden>
+          <h3 class="saved-profiles-title">Perfiles guardados en este equipo</h3>
+          <ul id="saved-profiles-list" class="saved-profiles-list"></ul>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- DIÁLOGO DE CONFIRMACIÓN -->
+  <dialog id="confirm-dialog" class="modal-dialog modal-dialog-sm" aria-labelledby="confirm-dialog-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="confirm-dialog-title">Confirmar acción</h2>
+        <button type="button" id="confirm-close-btn" class="modal-close" aria-label="Cerrar ventana">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p id="confirm-dialog-message" class="modal-desc"></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="confirm-cancel-btn" class="btn btn-secondary">Cancelar</button>
+        <button type="button" id="confirm-accept-btn" class="btn btn-danger">Confirmar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

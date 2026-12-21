@@ -1,0 +1,1022 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Qué es la *tecnoética* o ética tecnológica en el desarrollo y uso de soluciones digitales?",
+    "opciones": [
+      "La adopción de valores morales al crear, usar y decidir sobre tecnología",
+      "Un protocolo de cifrado asimétrico reservado a transferencias bancarias internacionales",
+      "La normativa fiscal europea que regula la facturación electrónica entre empresas",
+      "Un conjunto de técnicas gráficas para optimizar el renderizado de aplicaciones móviles"
+    ],
+    "respuesta_correcta": "La adopción de valores morales al crear, usar y decidir sobre tecnología",
+    "explicacion": "La ética tecnológica incorpora valores morales (privacidad, justicia, transparencia, sostenibilidad) a todas las fases del ciclo de vida digital."
+  },
+  {
+    "id": 2,
+    "pregunta": "Desde el punto de vista de la ética tecnológica, ¿qué implica el principio de *responsabilidad en la seguridad cibernética*?",
+    "opciones": [
+      "Proteger los sistemas y datos y notificar rápidamente cualquier brecha",
+      "Ocultar los incidentes de seguridad a los afectados para evitar pérdidas reputacionales graves",
+      "Delegar la seguridad al usuario final sin cifrar la información almacenada en servidores",
+      "Limitar la inversión en ciberseguridad únicamente a portales públicos con datos abiertos"
+    ],
+    "respuesta_correcta": "Proteger los sistemas y datos y notificar rápidamente cualquier brecha",
+    "explicacion": "La responsabilidad ética exige proteger la información de forma proactiva e informar con transparencia y celeridad ante violaciones de datos."
+  },
+  {
+    "id": 3,
+    "pregunta": "Una plataforma digital explica claramente cómo funciona su algoritmo de recomendación y permite a los usuarios ajustar sus preferencias. ¿Qué principio ético refleja principalmente?",
+    "opciones": [
+      "Transparencia y honestidad",
+      "Sostenibilidad ambiental digital",
+      "Tokenización financiera segura",
+      "Disponibilidad física continua"
+    ],
+    "respuesta_correcta": "Transparencia y honestidad",
+    "explicacion": "La transparencia algorítmica consiste en informar de manera clara sobre cómo operan los algoritmos y cómo influyen en las personas."
+  },
+  {
+    "id": 4,
+    "pregunta": "¿Por qué resulta fundamental abordar los *sesgos algorítmicos* en sistemas de inteligencia artificial aplicados a selección de personal o concesión de créditos?",
+    "opciones": [
+      "Para garantizar la equidad y evitar discriminación por factores irrelevantes",
+      "Para reducir el tamaño de los archivos binarios descargados en el navegador cliente",
+      "Para impedir que los titulares ejerzan el derecho de acceso sobre sus propios datos",
+      "Para eliminar la necesidad de contar con supervisión humana en decisiones críticas"
+    ],
+    "respuesta_correcta": "Para garantizar la equidad y evitar discriminación por factores irrelevantes",
+    "explicacion": "El principio de equidad y justicia exige mitigar sesgos algorítmicos y mantener supervisión humana para evitar discriminación."
+  },
+  {
+    "id": 5,
+    "pregunta": "En un sistema de IA utilizado por un banco para evaluar solicitudes de préstamo, ¿qué medida refuerza el uso ético del algoritmo?",
+    "opciones": [
+      "Permitir revisión humana y auditar la ausencia de sesgos discriminatorios",
+      "Entrenar el modelo exclusivamente con el código postal y la edad del solicitante",
+      "Impedir cualquier explicación al cliente sobre el resultado de su evaluación crediticia",
+      "Desactivar las actualizaciones de seguridad del servidor donde se aloja el modelo"
+    ],
+    "respuesta_correcta": "Permitir revisión humana y auditar la ausencia de sesgos discriminatorios",
+    "explicacion": "La supervisión humana y la eliminación de variables discriminatorias garantizan responsabilidad y equidad en decisiones asistidas por IA."
+  },
+  {
+    "id": 6,
+    "pregunta": "¿Qué implica el principio de *sostenibilidad* dentro de la ética tecnológica?",
+    "opciones": [
+      "Minimizar el impacto ambiental de fabricar, usar y desechar tecnología digital",
+      "Mantener en ejecución la misma versión del software sin parches durante diez años",
+      "Evitar el uso de energías renovables en centros de datos de alta disponibilidad",
+      "Sustituir toda documentación electrónica por copias impresas en papel por informe"
+    ],
+    "respuesta_correcta": "Minimizar el impacto ambiental de fabricar, usar y desechar tecnología digital",
+    "explicacion": "La sostenibilidad exige evaluar la huella ecológica de las infraestructuras y dispositivos TIC durante todo su ciclo de vida."
+  },
+  {
+    "id": 7,
+    "pregunta": "¿Qué dos normas de referencia citan los apuntes como marco legal clave de la protección de datos en España y la Unión Europea?",
+    "opciones": [
+      "El RGPD europeo y la Ley Orgánica 3/2018 (LOPDGDD)",
+      "La Ley de Propiedad Industrial de 1986 y el protocolo de cifrado TLS 1.3",
+      "El estándar de calidad ISO 9001 y la Directiva de Comercio Marítimo",
+      "El marco europeo DigComp y el protocolo seguro de transferencia SFTP"
+    ],
+    "respuesta_correcta": "El RGPD europeo y la Ley Orgánica 3/2018 (LOPDGDD)",
+    "explicacion": "En España rigen el RGPD europeo y la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales."
+  },
+  {
+    "id": 8,
+    "pregunta": "Una usuaria solicita a una red social que elimine publicaciones e imágenes antiguas suyas porque ya no son necesarias para el fin con el que se recopilaron. ¿Qué derecho ejerce?",
+    "opciones": [
+      "Derecho al olvido (supresión)",
+      "Derecho de portabilidad de red",
+      "Derecho de cita bibliográfica",
+      "Derecho de réplica comercial"
+    ],
+    "respuesta_correcta": "Derecho al olvido (supresión)",
+    "explicacion": "El derecho al olvido permite solicitar el borrado de datos personales cuando dejan de ser necesarios para la finalidad original de su tratamiento."
+  },
+  {
+    "id": 9,
+    "pregunta": "¿Qué caracteriza al *consentimiento informado* en materia de privacidad digital?",
+    "opciones": [
+      "Comprender el uso de los datos y dar aprobación explícita previa",
+      "Permitir el tratamiento sin aviso siempre que sirva para mejorar los servicios comerciales",
+      "Considerarlo válido aunque las condiciones queden ocultas en contratos no accesibles",
+      "Autorizar la venta indefinida de datos a terceros tras el primer registro en la web"
+    ],
+    "respuesta_correcta": "Comprender el uso de los datos y dar aprobación explícita previa",
+    "explicacion": "El consentimiento informado exige transparencia previa y aprobación expresa del titular antes de recoger o tratar sus datos personales."
+  },
+  {
+    "id": 10,
+    "pregunta": "Al revisar su perfil en un servicio en línea, un cliente detecta un error en su dirección postal y solicita consultarlo y modificarlo. ¿Qué derechos está ejerciendo?",
+    "opciones": [
+      "Derechos de acceso y rectificación",
+      "Derecho de veto algorítmico y descarga",
+      "Derecho de autor y licencia *copyleft*",
+      "Derecho de anonimato digital absoluto"
+    ],
+    "respuesta_correcta": "Derechos de acceso y rectificación",
+    "explicacion": "Las personas tienen derecho a acceder a los datos que terceros almacenan sobre ellas y a corregir cualquier dato inexacto o desactualizado."
+  },
+  {
+    "id": 11,
+    "pregunta": "¿Cuál de las siguientes prácticas ejemplifica la *no discriminación* en la gestión de datos personales de una plataforma digital?",
+    "opciones": [
+      "Ocultar nombre, edad o nacionalidad hasta confirmar una evaluación objetiva",
+      "Publicar el historial médico de los usuarios para agilizar la asignación de seguros",
+      "Aplicar tarifas distintas según el origen geográfico del cliente sin causa objetiva",
+      "Conceder o denegar alquileres basándose en fotografías personales de redes sociales"
+    ],
+    "respuesta_correcta": "Ocultar nombre, edad o nacionalidad hasta confirmar una evaluación objetiva",
+    "explicacion": "Ocultar atributos sensibles irrelevantes reduce el riesgo de discriminación en las decisiones tomadas por personas o algoritmos."
+  },
+  {
+    "id": 12,
+    "pregunta": "¿Qué garantiza la *confidencialidad de las comunicaciones* mediante cifrado de extremo a extremo en servicios como Signal?",
+    "opciones": [
+      "Que solo los participantes autorizados puedan leer los mensajes enviados",
+      "Que los mensajes queden almacenados sin cifrar para agilizar búsquedas globales",
+      "Que el administrador de una Wi-Fi pública pueda inspeccionar el texto transmitido",
+      "Que los archivos adjuntos queden limitados automáticamente a un solo kilobyte"
+    ],
+    "respuesta_correcta": "Que solo los participantes autorizados puedan leer los mensajes enviados",
+    "explicacion": "El cifrado de extremo a extremo impide la interceptación o lectura no autorizada de las comunicaciones durante su transmisión."
+  },
+  {
+    "id": 13,
+    "pregunta": "¿Qué abarca el concepto de *conciencia digital* según el temario?",
+    "opciones": [
+      "Evaluar críticamente la tecnología en privacidad, ética y uso equilibrado",
+      "Limitarse a consumir redes sociales siguiendo las recomendaciones del algoritmo",
+      "Dominar únicamente el lenguaje ensamblador de los procesadores modernos actuales",
+      "Rechazar cualquier herramienta tecnológica para eliminar riesgos en la red"
+    ],
+    "respuesta_correcta": "Evaluar críticamente la tecnología en privacidad, ética y uso equilibrado",
+    "explicacion": "La conciencia digital une comprensión tecnológica, evaluación crítica, seguridad, ética, equilibrio frente al uso excesivo y aprovechamiento productivo."
+  },
+  {
+    "id": 14,
+    "pregunta": "¿Cuál de estos ejemplos ilustra mejor la *participación activa* en el ámbito digital?",
+    "opciones": [
+      "Contribuir con código, revisiones y documentación en GitHub",
+      "Leer noticias de forma pasiva sin verificar fuentes ni interactuar",
+      "Descargar archivos desde fuentes desconocidas sin revisar su origen",
+      "Reenviar una cadena alarmista de mensajería sin contrastar su veracidad"
+    ],
+    "respuesta_correcta": "Contribuir con código, revisiones y documentación en GitHub",
+    "explicacion": "La participación activa trasciende el consumo pasivo e implica crear contenido, debatir con argumentos y colaborar en proyectos colectivos."
+  },
+  {
+    "id": 15,
+    "pregunta": "Dentro del *pensamiento crítico digital*, ¿qué papel cumple la *revisión por pares*?",
+    "opciones": [
+      "Validar el rigor y la credibilidad de un estudio por otros especialistas",
+      "Incrementar automáticamente el posicionamiento orgánico de una web en buscadores",
+      "Cifrar la comunicación entre el navegador del lector y el servidor de la revista",
+      "Sustituir la obligación de citar las fuentes y los autores originales consultados"
+    ],
+    "respuesta_correcta": "Validar el rigor y la credibilidad de un estudio por otros especialistas",
+    "explicacion": "La revisión por pares es un mecanismo esencial para respaldar la fiabilidad y calidad de la información científica y técnica."
+  },
+  {
+    "id": 16,
+    "pregunta": "Al evaluar una noticia técnica en Internet, un desarrollador comprueba su fecha de publicación y lee el párrafo completo donde aparece una cita. ¿Qué criterios está aplicando?",
+    "opciones": [
+      "Exploración de fechas y consideración del contexto",
+      "Tokenización financiera y bloqueo de *cookies* externas",
+      "Ofuscación de código y camuflaje de firmas digitales",
+      "Redundancia activa y escalabilidad horizontal web"
+    ],
+    "respuesta_correcta": "Exploración de fechas y consideración del contexto",
+    "explicacion": "Comprobar si los datos siguen vigentes y evitar citas sacadas de contexto son pasos clave en la evaluación crítica de información digital."
+  },
+  {
+    "id": 17,
+    "pregunta": "¿Qué son las *señales de alarma* al aplicar el pensamiento crítico frente a contenidos digitales?",
+    "opciones": [
+      "Afirmaciones sin evidencia, testimonios vagos y tono sensacionalista",
+      "Enlaces a publicaciones científicas revisadas por pares con fechas visibles",
+      "Artículos firmados por instituciones académicas con referencias contrastables",
+      "Documentos rigurosos que exponen múltiples perspectivas y su metodología"
+    ],
+    "respuesta_correcta": "Afirmaciones sin evidencia, testimonios vagos y tono sensacionalista",
+    "explicacion": "Detectar reclamos exagerados, falta de pruebas y tono sensacionalista permite descartar información engañosa o de baja calidad."
+  },
+  {
+    "id": 18,
+    "pregunta": "¿Cuál es la tríada de propiedades que resume el objetivo principal de la *ciberseguridad*?",
+    "opciones": [
+      "Confidencialidad, integridad y disponibilidad",
+      "Velocidad, portabilidad y escalabilidad web",
+      "Publicidad, monetización y viralidad social",
+      "Accesibilidad, diseño visual y compresión"
+    ],
+    "respuesta_correcta": "Confidencialidad, integridad y disponibilidad",
+    "explicacion": "La ciberseguridad protege sistemas, redes y datos para asegurar que solo accedan quienes deben, que la información no se altere y que esté disponible cuando se necesite."
+  },
+  {
+    "id": 19,
+    "pregunta": "¿En qué consiste la *autenticación multifactor (MFA)*?",
+    "opciones": [
+      "Exigir dos o más métodos distintos de verificación al iniciar sesión",
+      "Introducir dos veces la misma contraseña para evitar errores de teclado",
+      "Cambiar la dirección IP pública del ordenador antes de abrir el correo",
+      "Guardar una copia adicional de la contraseña en un texto sin cifrar"
+    ],
+    "respuesta_correcta": "Exigir dos o más métodos distintos de verificación al iniciar sesión",
+    "explicacion": "MFA añade capas adicionales de verificación para que, incluso si una credencial se filtra, el atacante no pueda acceder a la cuenta."
+  },
+  {
+    "id": 20,
+    "pregunta": "¿Qué función principal cumple una *VPN* (Red Privada Virtual)?",
+    "opciones": [
+      "Cifrar el tráfico de Internet y ocultar la dirección IP del usuario",
+      "Eliminar automáticamente cualquier virus ya instalado en el disco local",
+      "Reemplazar el sistema operativo del router por un gestor de bases de datos",
+      "Aumentar de forma física el ancho de banda contratado con el operador"
+    ],
+    "respuesta_correcta": "Cifrar el tráfico de Internet y ocultar la dirección IP del usuario",
+    "explicacion": "Una VPN crea un túnel cifrado que protege la confidencialidad de las comunicaciones y enmascara la IP real del usuario."
+  },
+  {
+    "id": 21,
+    "pregunta": "¿Qué diferencia a un *troyano* de un programa legítimo según el temario?",
+    "opciones": [
+      "Se oculta en software aparentemente legítimo para acceder sin permiso",
+      "Solo se propaga mediante cables de red desconectados de Internet",
+      "Mejora el rendimiento de la RAM mientras limpia ficheros temporales",
+      "Únicamente afecta a impresoras matriciales sin conexión de red local"
+    ],
+    "respuesta_correcta": "Se oculta en software aparentemente legítimo para acceder sin permiso",
+    "explicacion": "El troyano engaña al usuario presentándose como útil o inofensivo, permitiendo el control remoto, el robo de credenciales o la instalación de otro malware."
+  },
+  {
+    "id": 22,
+    "pregunta": "Un malware cifra todos los archivos de una clínica y exige un pago en criptomonedas para entregar la clave de descifrado. ¿De qué amenaza se trata?",
+    "opciones": [
+      "*Ransomware*",
+      "*Adware*",
+      "*Spyware*",
+      "*Malvertising*"
+    ],
+    "respuesta_correcta": "*Ransomware*",
+    "explicacion": "El *ransomware* secuestra archivos o sistemas mediante cifrado y reclama un rescate económico para recuperar el acceso."
+  },
+  {
+    "id": 23,
+    "pregunta": "Tras instalar una utilidad gratuita desde una web no oficial, un ordenador empieza a mostrar constantemente ventanas emergentes con publicidad. ¿Qué tipo de amenaza es la más probable?",
+    "opciones": [
+      "*Adware* o malware por descarga no confiable",
+      "*Ransomware* de cifrado total del disco",
+      "*Vishing* por suplantación telefónica",
+      "Ataque presencial de *QR Quishing*"
+    ],
+    "respuesta_correcta": "*Adware* o malware por descarga no confiable",
+    "explicacion": "La aparición continua de anuncios no deseados tras instalar software de fuentes dudosas apunta a *adware* o malware, no a *phishing* ni a *ransomware*."
+  },
+  {
+    "id": 24,
+    "pregunta": "¿Con qué finalidad emplean los virus informáticos técnicas de *camuflaje* como el cifrado de su propio código o la ofuscación?",
+    "opciones": [
+      "Evitar su detección por los antivirus y sistemas de seguridad",
+      "Reducir el tamaño de las copias de seguridad del sistema operativo",
+      "Compatibilizar el ejecutable con navegadores web antiguos y modernos",
+      "Mejorar la experiencia visual al instalar una actualización oficial"
+    ],
+    "respuesta_correcta": "Evitar su detección por los antivirus y sistemas de seguridad",
+    "explicacion": "Mediante cifrado, ofuscación o alteración de su firma, el malware intenta evadir el análisis de los sistemas de defensa."
+  },
+  {
+    "id": 25,
+    "pregunta": "¿En qué consiste la característica de *activación* en un virus informático?",
+    "opciones": [
+      "El mecanismo que dispara su ejecución por fecha, evento o acción",
+      "La compra de una licencia comercial válida para el sistema operativo",
+      "La creación de un punto de restauración antes de modificar archivos",
+      "El aviso automático enviado al soporte técnico del fabricante local"
+    ],
+    "respuesta_correcta": "El mecanismo que dispara su ejecución por fecha, evento o acción",
+    "explicacion": "Algunos virus permanecen latentes hasta que una fecha concreta, un evento interno o una acción del usuario dispara sus efectos."
+  },
+  {
+    "id": 26,
+    "pregunta": "¿Qué es el *malvertising* (publicidad maliciosa) como medio de propagación de malware?",
+    "opciones": [
+      "Anuncios comprometidos en webs legítimas que distribuyen malware",
+      "Folletos publicitarios impresos con enlaces hacia tiendas oficiales",
+      "Bloqueo de rastreadores publicitarios mediante extensiones seguras",
+      "Promoción de cursos oficiales de ciberseguridad en redes laborales"
+    ],
+    "respuesta_correcta": "Anuncios comprometidos en webs legítimas que distribuyen malware",
+    "explicacion": "El *malvertising* aprovecha redes de anuncios para alcanzar a usuarios en webs de confianza sin necesidad de comprometer directamente el sitio visitado."
+  },
+  {
+    "id": 27,
+    "pregunta": "Un empleado encuentra una memoria USB sin identificar en el aparcamiento de la empresa y la conecta a su equipo para ver su contenido. ¿Qué medio de propagación está facilitando?",
+    "opciones": [
+      "Dispositivos extraíbles infectados",
+      "*Smishing* mediante mensajes SMS",
+      "*Vishing* en llamadas corporativas",
+      "Rastreo por *cookies* de terceros"
+    ],
+    "respuesta_correcta": "Dispositivos extraíbles infectados",
+    "explicacion": "Dejar unidades USB en lugares públicos es una táctica habitual para propagar malware aprovechando la curiosidad de la víctima."
+  },
+  {
+    "id": 28,
+    "pregunta": "¿Cuál de estos conjuntos recoge correctamente medios de propagación comunes del malware según los apuntes?",
+    "opciones": [
+      "Correo, webs maliciosas, redes sociales, USB y *malvertising*",
+      "Impresoras láser, monitores IPS, teclados mecánicos y ratones ópticos",
+      "Protocolos TLS, redes VPN, cortafuegos y gestores de contraseñas",
+      "Certificados digitales, MFA, parches oficiales y tiendas verificadas"
+    ],
+    "respuesta_correcta": "Correo, webs maliciosas, redes sociales, USB y *malvertising*",
+    "explicacion": "Los atacantes distribuyen malware principalmente por correo, webs comprometidas, redes sociales, unidades extraíbles y anuncios maliciosos."
+  },
+  {
+    "id": 29,
+    "pregunta": "Un trabajador recibe un correo que imita la imagen de su banco y enlaza a una web falsa para robar usuario y contraseña. ¿Qué amenaza es?",
+    "opciones": [
+      "*Phishing*",
+      "*Quishing*",
+      "*Vishing*",
+      "*Ransomware*"
+    ],
+    "respuesta_correcta": "*Phishing*",
+    "explicacion": "El *phishing* emplea correos o páginas fraudulentas que suplantan a entidades legítimas para obtener credenciales o datos financieros."
+  },
+  {
+    "id": 30,
+    "pregunta": "¿Cómo se denomina específicamente la variante de *phishing* ejecutada mediante mensajes de texto (SMS)?",
+    "opciones": [
+      "*Smishing*",
+      "*Vishing*",
+      "*Quishing*",
+      "*Spoofing*"
+    ],
+    "respuesta_correcta": "*Smishing*",
+    "explicacion": "El *smishing* combina SMS y *phishing* para engañar a la víctima mediante enlaces o solicitudes urgentes enviadas al teléfono."
+  },
+  {
+    "id": 31,
+    "pregunta": "Alguien llama por teléfono haciéndose pasar por el soporte técnico de un operador de Internet y solicita el número de cuenta y las claves para «verificar la identidad». ¿Qué ataque es?",
+    "opciones": [
+      "*Vishing*",
+      "*Smishing*",
+      "*Ransomware*",
+      "*Adware*"
+    ],
+    "respuesta_correcta": "*Vishing*",
+    "explicacion": "El *vishing* es el *phishing* realizado por voz (llamadas telefónicas) con el fin de obtener información confidencial."
+  },
+  {
+    "id": 32,
+    "pregunta": "Una persona escanea un código QR pegado en el cartel de una cafetería que promete un descuento y acaba introduciendo su tarjeta en una pasarela falsa. ¿Qué amenaza ha sufrido?",
+    "opciones": [
+      "*QR Quishing*",
+      "*Malvertising* web",
+      "Fuerza bruta SSH",
+      "Escaneo bajo demanda"
+    ],
+    "respuesta_correcta": "*QR Quishing*",
+    "explicacion": "El *quishing* utiliza códigos QR maliciosos para redirigir a la víctima hacia páginas fraudulentas diseñadas para robar datos o dinero."
+  },
+  {
+    "id": 33,
+    "pregunta": "¿Qué diferencia a una *Fake App* (aplicación falsa) de un ataque de *phishing* dirigido a empresas?",
+    "opciones": [
+      "La *Fake App* suplanta una app para robar datos; el *phishing* dirigido apunta a empleados",
+      "La *Fake App* solo opera en redes internas y el *phishing* dirigido solo afecta a menores de edad",
+      "Ambas amenazas consisten únicamente en llamadas telefónicas automatizadas de voz sintética",
+      "La *Fake App* se descarga exclusivamente desde repositorios oficiales auditados por el fabricante"
+    ],
+    "respuesta_correcta": "La *Fake App* suplanta una app para robar datos; el *phishing* dirigido apunta a empleados",
+    "explicacion": "Las aplicaciones falsas se hacen pasar por software legítimo en fuentes no verificadas, mientras que el *phishing* dirigido se diseña específicamente contra organizaciones."
+  },
+  {
+    "id": 34,
+    "pregunta": "¿Qué ocurre en un ataque de *spoofing* (suplantación de identidad)?",
+    "opciones": [
+      "Se imita la identidad de otra persona o entidad para cometer fraude",
+      "Un antivirus pone en cuarentena un adjunto sospechoso de correo electrónico",
+      "Un usuario cifra una carpeta local antes de subirla a la nube corporativa",
+      "Un cortafuegos bloquea un puerto TCP no autorizado en el router doméstico"
+    ],
+    "respuesta_correcta": "Se imita la identidad de otra persona o entidad para cometer fraude",
+    "explicacion": "El *spoofing* busca suplantar identidades legítimas (perfiles, remitentes, sitios) para ganarse la confianza de la víctima."
+  },
+  {
+    "id": 35,
+    "pregunta": "Un empleado recibe un mensaje directo sospechoso de su supuesto banco pidiéndole validar su cuenta en un enlace. ¿Cuál es la primera reacción correcta?",
+    "opciones": [
+      "Evitar el enlace, revisar el remitente y usar un canal oficial",
+      "Introducir las credenciales una sola vez para verificar si el portal responde",
+      "Reenviar el enlace a otros compañeros para comprobar si abre en sus equipos",
+      "Desactivar el antivirus temporalmente para evitar avisos molestos del navegador"
+    ],
+    "respuesta_correcta": "Evitar el enlace, revisar el remitente y usar un canal oficial",
+    "explicacion": "Ante mensajes urgentes o sospechosos se debe evitar el enlace, comprobar el remitente y acceder siempre por vías oficiales conocidas."
+  },
+  {
+    "id": 36,
+    "pregunta": "En el ámbito corporativo, tras detectar un correo sospechoso de *phishing* y evitar hacer clic, ¿qué paso inmediato corresponde realizar al empleado?",
+    "opciones": [
+      "Avisar al equipo de seguridad con datos del remitente y contenido",
+      "Eliminar el mensaje sin informar a nadie para mantener la bandeja limpia",
+      "Responder al remitente pidiendo que acredite su identidad con otro enlace",
+      "Publicar el mensaje completo en un foro público para consultar opiniones"
+    ],
+    "respuesta_correcta": "Avisar al equipo de seguridad con datos del remitente y contenido",
+    "explicacion": "Comunicar el incidente con evidencias permite al equipo de seguridad investigar la campaña, bloquear el remitente y alertar al resto de la plantilla."
+  },
+  {
+    "id": 37,
+    "pregunta": "En una red social, un estafador se hace pasar por una persona de confianza para obtener imágenes íntimas de una víctima y posteriormente exigirle dinero para no difundirlas. ¿Qué riesgo describe el temario?",
+    "opciones": [
+      "*Sexting* con extorsión (*sexting phishing*)",
+      "Inyección de *cookies* de sesión activa",
+      "Escaneo sistemático de puertos externos",
+      "Fragmentación de paquetes en capa IP"
+    ],
+    "respuesta_correcta": "*Sexting* con extorsión (*sexting phishing*)",
+    "explicacion": "Los estafadores obtienen contenido íntimo mediante engaño para luego chantajear a la víctima bajo amenaza de publicación."
+  },
+  {
+    "id": 38,
+    "pregunta": "¿Por qué una *brecha de seguridad* no requiere necesariamente la intervención de un virus informático?",
+    "opciones": [
+      "Puede deberse a un equipo perdido sin cifrar o permisos mal configurados",
+      "Porque las brechas de seguridad solo ocurren en redes eléctricas sin ordenadores",
+      "Porque el malware es incapaz de exponer información sensible guardada en discos",
+      "Porque los datos cifrados siempre quedan expuestos públicamente de forma automática"
+    ],
+    "respuesta_correcta": "Puede deberse a un equipo perdido sin cifrar o permisos mal configurados",
+    "explicacion": "La exposición de datos puede deberse tanto a ataques externos como a errores humanos o de configuración, como perder un portátil sin cifrar."
+  },
+  {
+    "id": 39,
+    "pregunta": "Un mensaje viral promete vales de 100 euros de un supermercado si completas un formulario con tus datos y lo reenvías a diez contactos. ¿Qué señales indican que es un bulo fraudulento?",
+    "opciones": [
+      "Oferta irreal, exigencia de reenvío masivo y falta de web oficial",
+      "Lenguaje neutro, enlace al dominio corporativo real y sin petición de datos",
+      "Publicación simultánea en el boletín oficial y soporte directo de la cadena",
+      "Aviso explícito y visible de que no hace falta compartir el mensaje"
+    ],
+    "respuesta_correcta": "Oferta irreal, exigencia de reenvío masivo y falta de web oficial",
+    "explicacion": "Los bulos fraudulentos suelen apelar a premios irreales, pedir difusión en cadena y omitir canales oficiales verificables."
+  },
+  {
+    "id": 40,
+    "pregunta": "¿Qué herramienta del temario es específica para comprobar si una **imagen** ha aparecido antes en otras webs mediante búsqueda inversa?",
+    "opciones": [
+      "`TinEye` / `Google Reverse Image Search`",
+      "`YouTube DataViewer`",
+      "`PDF Analyzer`",
+      "`Check4Spam`"
+    ],
+    "respuesta_correcta": "`TinEye` / `Google Reverse Image Search`",
+    "explicacion": "Tanto `Google Reverse Image Search` como `TinEye` permiten rastrear imágenes similares en la web para conocer su contexto y origen real."
+  },
+  {
+    "id": 41,
+    "pregunta": "¿Qué función cumple la herramienta `FotoForensics` citada en el apartado de verificación de bulos?",
+    "opciones": [
+      "Detectar modificaciones o manipulaciones digitales en imágenes",
+      "Consultar los metadatos técnicos de vídeos subidos a YouTube",
+      "Comprobar si un correo corporativo contiene enlaces de *phishing*",
+      "Calificar el sesgo editorial de distintos portales de noticias"
+    ],
+    "respuesta_correcta": "Detectar modificaciones o manipulaciones digitales en imágenes",
+    "explicacion": "`FotoForensics` se orienta al análisis técnico de imágenes para descubrir señales de edición o alteración digital."
+  },
+  {
+    "id": 42,
+    "pregunta": "¿Qué herramienta se recomienda en el temario para verificar la autenticidad de **vídeos** en redes sociales?",
+    "opciones": [
+      "`InVID Verification Plugin`",
+      "`TinEye`",
+      "`PDF Analyzer`",
+      "`FactCheck.org`"
+    ],
+    "respuesta_correcta": "`InVID Verification Plugin`",
+    "explicacion": "`InVID Verification Plugin` es una extensión de navegador diseñada específicamente para ayudar a verificar vídeos difundidos en redes sociales."
+  },
+  {
+    "id": 43,
+    "pregunta": "¿Para qué se utiliza `YouTube DataViewer`?",
+    "opciones": [
+      "Consultar metadatos de vídeos en YouTube para verificar su origen",
+      "Detectar alteraciones en documentos PDF firmados o editados",
+      "Bloquear anuncios emergentes y scripts en foros públicos web",
+      "Almacenar contraseñas seguras dentro de bóvedas cifradas"
+    ],
+    "respuesta_correcta": "Consultar metadatos de vídeos en YouTube para verificar su origen",
+    "explicacion": "`YouTube DataViewer` permite examinar metadatos asociados a un vídeo de YouTube para comprobar su contexto de publicación."
+  },
+  {
+    "id": 44,
+    "pregunta": "¿Qué objetivo tienen servicios como `Media Bias/Fact Check` o `NewsGuard`?",
+    "opciones": [
+      "Clasificar la credibilidad y el sesgo de medios y webs de noticias",
+      "Buscar copias idénticas de fotografías en foros internacionales",
+      "Eliminar virus residentes en el sector de arranque de un disco",
+      "Cifrar correos electrónicos mediante algoritmos de clave pública"
+    ],
+    "respuesta_correcta": "Clasificar la credibilidad y el sesgo de medios y webs de noticias",
+    "explicacion": "Estas herramientas ayudan a valorar la fiabilidad editorial y los sesgos de fuentes informativas digitales."
+  },
+  {
+    "id": 45,
+    "pregunta": "¿Qué es el servicio **017** gestionado por el **INCIBE** en España?",
+    "opciones": [
+      "Línea gratuita de ayuda en ciberseguridad (todos los días, 9–21 h)",
+      "Teléfono exclusivo para trámites de tráfico y renovación de permisos",
+      "Servicio comercial de venta de licencias antivirus para grandes empresas",
+      "Portal técnico para emitir certificados SSL/TLS de pago en servidores"
+    ],
+    "respuesta_correcta": "Línea gratuita de ayuda en ciberseguridad (todos los días, 9–21 h)",
+    "explicacion": "El 017 del Instituto Nacional de Ciberseguridad (INCIBE) ofrece asistencia especializada en seguridad digital y privacidad todos los días del año de 9:00 a 21:00."
+  },
+  {
+    "id": 46,
+    "pregunta": "¿Qué implica la *alfabetización mediática* frente a los bulos en Internet?",
+    "opciones": [
+      "Evaluar críticamente la información y verificar antes de compartir",
+      "Generar titulares virales para acelerar la difusión de rumores recientes",
+      "Confiar en cualquier publicación que acumule muchos compartidos sociales",
+      "Dejar de consultar información digital de fuentes académicas o periodísticas"
+    ],
+    "respuesta_correcta": "Evaluar críticamente la información y verificar antes de compartir",
+    "explicacion": "La alfabetización mediática capacita a los usuarios para contrastar fuentes y frenar la desinformación."
+  },
+  {
+    "id": 47,
+    "pregunta": "Según el *modelo de responsabilidad compartida* en la nube descrito en los apuntes, ¿de qué es responsable la empresa cliente que despliega su aplicación?",
+    "opciones": [
+      "De permisos de acceso, configuración de la app y sus datos",
+      "De la seguridad física de los edificios donde están los servidores",
+      "De la disponibilidad del hardware físico y la refrigeración del centro",
+      "Del mantenimiento del sistema operativo base de los hipervisores físicos"
+    ],
+    "respuesta_correcta": "De permisos de acceso, configuración de la app y sus datos",
+    "explicacion": "En la nube, el proveedor protege la infraestructura física y la disponibilidad del servicio, mientras el cliente debe configurar correctamente accesos, aplicaciones y datos."
+  },
+  {
+    "id": 48,
+    "pregunta": "En un incidente en la nube donde un atacante accede a datos porque la empresa dejó abiertos los permisos de su aplicación, ¿dónde recae principalmente la responsabilidad?",
+    "opciones": [
+      "En la empresa cliente, por configurar mal el acceso a sus datos",
+      "En el proveedor de nube, aunque su infraestructura física siga intacta",
+      "En la operadora de telefonía móvil empleada por el usuario final",
+      "En el fabricante del navegador web utilizado para abrir el portal"
+    ],
+    "respuesta_correcta": "En la empresa cliente, por configurar mal el acceso a sus datos",
+    "explicacion": "El modelo de responsabilidad compartida atribuye al cliente la gestión de permisos y la seguridad dentro de su propia aplicación y datos."
+  },
+  {
+    "id": 49,
+    "pregunta": "¿Qué función realiza el componente de *escaneo en tiempo real* de un antivirus?",
+    "opciones": [
+      "Vigilar archivos y actividad de forma continua y bloquear amenazas",
+      "Ejecutar solo revisiones manuales sobre una carpeta elegida por el usuario",
+      "Programar copias de seguridad semanales en un disco duro externo",
+      "Emitir certificados digitales para servidores de correo saliente SMTP"
+    ],
+    "respuesta_correcta": "Vigilar archivos y actividad de forma continua y bloquear amenazas",
+    "explicacion": "El escaneo en tiempo real analiza de forma permanente descargas y accesos a archivos, a diferencia del escaneo bajo demanda que es manual."
+  },
+  {
+    "id": 50,
+    "pregunta": "¿En qué se diferencia un *escaneo bajo demanda* del *escaneo en tiempo real* en un antivirus?",
+    "opciones": [
+      "Lo inicia manualmente el usuario sobre rutas o unidades concretas",
+      "Solo puede ejecutarse en servidores aislados sin conexión a Internet",
+      "Se limita exclusivamente a analizar correos electrónicos salientes",
+      "Desactiva automáticamente el cortafuegos mientras dura la revisión"
+    ],
+    "respuesta_correcta": "Lo inicia manualmente el usuario sobre rutas o unidades concretas",
+    "explicacion": "Ambos se complementan: el tiempo real actúa de forma continua y el bajo demanda permite inspeccionar manualmente ubicaciones sospechosas."
+  },
+  {
+    "id": 51,
+    "pregunta": "¿Qué hace el componente de *protección de correo electrónico* de una suite antivirus al detectar un adjunto malicioso?",
+    "opciones": [
+      "Lo bloquea o envía a cuarentena antes de que se abra",
+      "Lo reenvía a los contactos para comprobar si es falso positivo",
+      "Desinstala el cliente de correo y borra las copias locales",
+      "Cambia la contraseña del servidor sin avisar al administrador"
+    ],
+    "respuesta_correcta": "Lo bloquea o envía a cuarentena antes de que se abra",
+    "explicacion": "La protección de correo escanea mensajes entrantes y salientes para aislar archivos peligrosos en cuarentena."
+  },
+  {
+    "id": 52,
+    "pregunta": "¿Por qué son esenciales las *actualizaciones automáticas* en un software antivirus?",
+    "opciones": [
+      "Actualizan las definiciones para detectar las amenazas más recientes",
+      "Aumentan la capacidad física disponible del disco duro del equipo",
+      "Permiten prescindir de los parches de seguridad del sistema operativo",
+      "Evitan la necesidad de usar contraseñas robustas en cuentas web"
+    ],
+    "respuesta_correcta": "Actualizan las definiciones para detectar las amenazas más recientes",
+    "explicacion": "Sin definiciones actualizadas, el antivirus pierde eficacia frente a nuevas variantes de malware."
+  },
+  {
+    "id": 53,
+    "pregunta": "¿Qué consecuencia principal tiene desactivar las protecciones activas de un antivirus en un equipo conectado a Internet?",
+    "opciones": [
+      "El sistema queda mucho más vulnerable a malware y amenazas",
+      "El equipo se vuelve más resistente frente a campañas de *phishing*",
+      "Se activa automáticamente un cifrado completo en todo el disco",
+      "El proveedor de Internet bloquea todas las descargas maliciosas"
+    ],
+    "respuesta_correcta": "El sistema queda mucho más vulnerable a malware y amenazas",
+    "explicacion": "Desactivar módulos como la protección en tiempo real, web o el cortafuegos expone el sistema a intrusiones y código malicioso."
+  },
+  {
+    "id": 54,
+    "pregunta": "¿Cuál es la función correcta de una solución antivirus/antimalware moderna?",
+    "opciones": [
+      "Detectar y eliminar virus, gusanos, troyanos, *ransomware* y otro malware",
+      "Detectar exclusivamente virus clásicos ubicados en el sector de arranque",
+      "Sustituir por completo a los sistemas SIEM y gestores de vulnerabilidades",
+      "Impedir la pérdida de datos provocada por un fallo físico del disco"
+    ],
+    "respuesta_correcta": "Detectar y eliminar virus, gusanos, troyanos, *ransomware* y otro malware",
+    "explicacion": "Las herramientas antimalware actuales abarcan un amplio espectro de amenazas más allá de los virus tradicionales."
+  },
+  {
+    "id": 55,
+    "pregunta": "¿Qué es un *firewall* (cortafuegos) en arquitectura de ciberseguridad?",
+    "opciones": [
+      "Software o hardware que filtra el tráfico según reglas predefinidas",
+      "Aplicación dedicada únicamente a comprimir archivos antes del envío",
+      "Dispositivo de almacenamiento externo reservado a copias semanales",
+      "Extensión de navegador orientada a modificar estilos CSS en páginas"
+    ],
+    "respuesta_correcta": "Software o hardware que filtra el tráfico según reglas predefinidas",
+    "explicacion": "El cortafuegos actúa como barrera entre una red interna confiable y redes externas no confiables, aplicando políticas de filtrado."
+  },
+  {
+    "id": 56,
+    "pregunta": "¿Qué ventaja adicional aporta un *firewall* a los administradores de red además de bloquear accesos no autorizados?",
+    "opciones": [
+      "Monitorizar y registrar el tráfico para detectar actividad sospechosa",
+      "Generar automáticamente contraseñas maestras para toda la plantilla",
+      "Corregir errores de sintaxis en el código fuente desplegado en producción",
+      "Automatizar campañas de marketing en plataformas de redes sociales"
+    ],
+    "respuesta_correcta": "Monitorizar y registrar el tráfico para detectar actividad sospechosa",
+    "explicacion": "Los registros de un *firewall* facilitan la visibilidad sobre el tráfico y la respuesta ágil ante intentos de intrusión."
+  },
+  {
+    "id": 57,
+    "pregunta": "¿Cuál es la diferencia fundamental entre un sistema **IDS** y un sistema **IPS**?",
+    "opciones": [
+      "El IDS detecta y monitoriza; el IPS además bloquea intrusiones",
+      "El IDS es solo hardware y el IPS solo funciona como extensión web",
+      "El IDS cifra correos electrónicos y el IPS hace copias automáticas",
+      "El IDS actúa en redes domésticas y el IPS en móviles sin conexión"
+    ],
+    "respuesta_correcta": "El IDS detecta y monitoriza; el IPS además bloquea intrusiones",
+    "explicacion": "IDS significa *Intrusion Detection System* (solo detecta y monitoriza); IPS significa *Intrusion Prevention System* (actúa para impedir la amenaza)."
+  },
+  {
+    "id": 58,
+    "pregunta": "¿Cuál de las siguientes herramientas se clasifica en el temario como ejemplo de IDS/IPS?",
+    "opciones": [
+      "`Snort` o `Suricata`",
+      "`Nessus` o `Qualys`",
+      "`Splunk` o `IBM QRadar`",
+      "`Google Authenticator`"
+    ],
+    "respuesta_correcta": "`Snort` o `Suricata`",
+    "explicacion": "El temario cita `Snort` (IDS), `Suricata` (IDS/IPS) y `Palo Alto Networks` (IPS) como ejemplos representativos."
+  },
+  {
+    "id": 59,
+    "pregunta": "¿Qué función desempeña una plataforma **SIEM** (*Security Information and Event Management*)?",
+    "opciones": [
+      "Recopilar, correlacionar y analizar *logs* de seguridad de múltiples fuentes",
+      "Almacenar contraseñas personales en el navegador web con autocompletado",
+      "Sustituir los certificados TLS en las comunicaciones HTTPS corporativas",
+      "Comprimir y encriptar copias de seguridad locales en unidades ópticas"
+    ],
+    "respuesta_correcta": "Recopilar, correlacionar y analizar *logs* de seguridad de múltiples fuentes",
+    "explicacion": "Plataformas SIEM como `Splunk Enterprise Security`, `IBM QRadar` o `LogRhythm` centralizan y correlacionan *logs* de toda la infraestructura."
+  },
+  {
+    "id": 60,
+    "pregunta": "¿Qué abarca la *gestión de vulnerabilidades* (con herramientas como `Nessus` o `Qualys`)?",
+    "opciones": [
+      "Identificar, evaluar, priorizar y remediar vulnerabilidades en sistemas",
+      "Monitorizar exclusivamente el tráfico inalámbrico de redes públicas",
+      "Crear campañas simuladas de marketing digital en redes sociales",
+      "Filtrar correos comerciales no deseados en cuentas personales"
+    ],
+    "respuesta_correcta": "Identificar, evaluar, priorizar y remediar vulnerabilidades en sistemas",
+    "explicacion": "La gestión de vulnerabilidades sigue un ciclo continuo de detección, valoración del riesgo, priorización y mitigación/remediación."
+  },
+  {
+    "id": 61,
+    "pregunta": "¿Para qué sirven las soluciones específicas de *seguridad de correo electrónico* como `Proofpoint` o `Mimecast`?",
+    "opciones": [
+      "Proteger frente a *phishing*, malware adjunto y *spam*",
+      "Editar vídeos en alta definición con múltiples pistas",
+      "Diseñar diagramas entidad-relación de bases de datos",
+      "Realizar búsquedas inversas de imágenes en la web"
+    ],
+    "respuesta_correcta": "Proteger frente a *phishing*, malware adjunto y *spam*",
+    "explicacion": "Las pasarelas de seguridad de correo filtran mensajes y adjuntos maliciosos antes de que alcancen los buzones de los usuarios."
+  },
+  {
+    "id": 62,
+    "pregunta": "¿Qué es la *tokenización* aplicada a transacciones financieras en línea?",
+    "opciones": [
+      "Sustituir datos de tarjeta por un *token* para protegerlos en tránsito y reposo",
+      "Publicar el número completo de la tarjeta en una *cookie* de terceros sin cifrar",
+      "Enviar las credenciales bancarias por SMS para acelerar la verificación final",
+      "Reutilizar una misma clave de API en todos los entornos de pruebas y producción"
+    ],
+    "respuesta_correcta": "Sustituir datos de tarjeta por un *token* para protegerlos en tránsito y reposo",
+    "explicacion": "La tokenización reduce la exposición directa de datos financieros reales al operar con referencias seguras en lugar del dato sensible original."
+  },
+  {
+    "id": 63,
+    "pregunta": "¿Qué medidas técnicas sólidas recomienda el temario para proteger una red Wi-Fi?",
+    "opciones": [
+      "Cifrado `WPA2`/`WPA3`, clave robusta, cortafuegos y monitorización",
+      "Dejar la red abierta sin contraseña para evitar bloqueos de conexión",
+      "Mantener siempre la clave predeterminada impresa en el propio router",
+      "Desactivar el cortafuegos del router para reducir la latencia local"
+    ],
+    "respuesta_correcta": "Cifrado `WPA2`/`WPA3`, clave robusta, cortafuegos y monitorización",
+    "explicacion": "La protección efectiva de una Wi-Fi se apoya en cifrado moderno (`WPA2`/`WPA3`), credenciales sólidas y control activo del tráfico."
+  },
+  {
+    "id": 64,
+    "pregunta": "¿Qué es una *cookie* en el contexto de la navegación web?",
+    "opciones": [
+      "Pequeño archivo de texto que recuerda preferencias, sesiones o rastrea uso",
+      "Módulo de hardware encargado de cifrar la memoria RAM del equipo",
+      "Certificado digital emitido por una autoridad de certificación europea",
+      "Programa ejecutable diseñado obligatoriamente para propagar virus"
+    ],
+    "respuesta_correcta": "Pequeño archivo de texto que recuerda preferencias, sesiones o rastrea uso",
+    "explicacion": "Las *cookies* permiten mantener sesiones y preferencias legítimas, aunque también se emplean para seguimiento publicitario."
+  },
+  {
+    "id": 65,
+    "pregunta": "¿Por qué muchos usuarios optan por bloquear las *cookies de terceros* en la configuración de privacidad del navegador?",
+    "opciones": [
+      "Para limitar el rastreo entre sitios web con fines publicitarios",
+      "Para evitar que el sistema operativo descargue parches de seguridad",
+      "Para impedir que las páginas web utilicen el protocolo seguro HTTPS",
+      "Para borrar permanentemente las claves almacenadas en el gestor"
+    ],
+    "respuesta_correcta": "Para limitar el rastreo entre sitios web con fines publicitarios",
+    "explicacion": "Las *cookies* de terceros son colocadas por dominios externos al sitio visitado y suelen utilizarse para elaborar perfiles de navegación y anuncios dirigidos."
+  },
+  {
+    "id": 66,
+    "pregunta": "¿Cuál de las siguientes afirmaciones describe correctamente el propósito de un *administrador de contraseñas* (por ejemplo, `Bitwarden`)?",
+    "opciones": [
+      "Cifra contraseñas únicas para cada cuenta tras una clave maestra",
+      "Permite reutilizar una contraseña sencilla en todas las plataformas",
+      "Publica las credenciales en abierto para consultarlas desde fuera",
+      "Sustituye al protocolo TLS cuando una web solo admite HTTP plano"
+    ],
+    "respuesta_correcta": "Cifra contraseñas únicas para cada cuenta tras una clave maestra",
+    "explicacion": "Los gestores cifran una bóveda personal que facilita usar claves largas, aleatorias y diferentes en cada cuenta sin tener que memorizarlas."
+  },
+  {
+    "id": 67,
+    "pregunta": "¿Qué característica hace especialmente insegura una contraseña como `carlos1999` o `contraseña123`?",
+    "opciones": [
+      "Es corta, predecible y usa datos personales o patrones comunes",
+      "Resulta incompatible técnicamente con la autenticación en dos pasos",
+      "No puede almacenarse cifrada en una base de datos relacional",
+      "Los navegadores la rechazan si hay *cookies* de sesión activadas"
+    ],
+    "respuesta_correcta": "Es corta, predecible y usa datos personales o patrones comunes",
+    "explicacion": "Una contraseña robusta debe ser larga, combinar distintos tipos de caracteres y evitar nombres, fechas o secuencias triviales."
+  },
+  {
+    "id": 68,
+    "pregunta": "¿Cuál es una práctica esencial respecto a las credenciales cuando se manejan múltiples servicios digitales?",
+    "opciones": [
+      "Evitar reutilizar la misma contraseña en diferentes cuentas",
+      "Anotar todas las contraseñas en un texto plano compartido",
+      "Compartir la contraseña maestra con todo el equipo de clase",
+      "Desactivar la verificación en dos pasos en cuentas sensibles"
+    ],
+    "respuesta_correcta": "Evitar reutilizar la misma contraseña en diferentes cuentas",
+    "explicacion": "La reutilización provoca un efecto dominó si un único servicio sufre una brecha de credenciales."
+  },
+  {
+    "id": 69,
+    "pregunta": "¿Cuál es la función real y correcta de mantener *copias de seguridad* periódicas en materia de ciberseguridad?",
+    "opciones": [
+      "Recuperar datos tras un incidente, *ransomware* o fallo técnico",
+      "Prevenir directamente la infección al abrir un adjunto malicioso",
+      "Sustituir al *firewall* filtrando conexiones entrantes externas",
+      "Bloquear anuncios maliciosos antes de que cargue la página web"
+    ],
+    "respuesta_correcta": "Recuperar datos tras un incidente, *ransomware* o fallo técnico",
+    "explicacion": "Las copias de seguridad son una medida de recuperación y resiliencia (no de prevención de la infección); minimizan el impacto ante incidentes."
+  },
+  {
+    "id": 70,
+    "pregunta": "¿Por qué es crucial mantener actualizados el sistema operativo, los navegadores y las aplicaciones?",
+    "opciones": [
+      "Incluyen parches que corrigen vulnerabilidades conocidas",
+      "Eliminan la necesidad de usar protocolos cifrados HTTPS",
+      "Impiden físicamente caer en engaños telefónicos *vishing*",
+      "Convierten cualquier aplicación en software de código abierto"
+    ],
+    "respuesta_correcta": "Incluyen parches que corrigen vulnerabilidades conocidas",
+    "explicacion": "Muchos ataques aprovechan fallos ya parcheados en sistemas sin actualizar; instalar actualizaciones reduce la superficie de ataque."
+  },
+  {
+    "id": 71,
+    "pregunta": "¿De dónde debe descargarse el software para reducir el riesgo de instalar versiones manipuladas con malware?",
+    "opciones": [
+      "De fuentes oficiales del proveedor o tiendas verificadas",
+      "De redes *peer-to-peer* anónimas empaquetadas por terceros",
+      "De enlaces acortados recibidos en correos masivos externos",
+      "De ventanas emergentes con descuentos o regalos irreales"
+    ],
+    "respuesta_correcta": "De fuentes oficiales del proveedor o tiendas verificadas",
+    "explicacion": "Descargar únicamente desde canales oficiales minimiza la probabilidad de ejecutar instaladores comprometidos."
+  },
+  {
+    "id": 72,
+    "pregunta": "¿Qué son los *protocolos seguros* en las comunicaciones de red?",
+    "opciones": [
+      "Estándares que protegen integridad, confidencialidad y autenticidad",
+      "Programas antivirus integrados de fábrica en la placa base",
+      "Aplicaciones web diseñadas para verificar bulos en redes sociales",
+      "Políticas internas de recursos humanos sobre horario de teletrabajo"
+    ],
+    "respuesta_correcta": "Estándares que protegen integridad, confidencialidad y autenticidad",
+    "explicacion": "Protocolos como HTTPS, TLS, SSH o SFTP cifran y autentican la información en tránsito para protegerla frente a interceptaciones o alteraciones."
+  },
+  {
+    "id": 73,
+    "pregunta": "¿Qué protocolo cifra las comunicaciones entre cliente y servidor en conexiones `HTTPS`?",
+    "opciones": [
+      "`SSL/TLS`",
+      "`FTP`",
+      "`SMTP`",
+      "`HTTP`"
+    ],
+    "respuesta_correcta": "`SSL/TLS`",
+    "explicacion": "`HTTPS` es la extensión segura de `HTTP` que se apoya en `SSL/TLS` para cifrar el tráfico web y autenticar al servidor."
+  },
+  {
+    "id": 74,
+    "pregunta": "Un administrador de sistemas necesita conectarse de forma remota a un servidor Linux para ejecutar comandos a través de un canal cifrado. ¿Qué protocolo es el adecuado?",
+    "opciones": [
+      "`SSH`",
+      "`HTTP`",
+      "`FTP`",
+      "`SMTP`"
+    ],
+    "respuesta_correcta": "`SSH`",
+    "explicacion": "`SSH` (*Secure Shell*) permite la administración remota y la transferencia segura de datos mediante una conexión cifrada."
+  },
+  {
+    "id": 75,
+    "pregunta": "¿Qué conjunto de protocolos se utiliza habitualmente para asegurar comunicaciones IP en túneles VPN que interconectan oficinas de una empresa?",
+    "opciones": [
+      "`IPsec`",
+      "`HTTP`",
+      "`SMTPS`",
+      "`DNS`"
+    ],
+    "respuesta_correcta": "`IPsec`",
+    "explicacion": "`IPsec` (*Internet Protocol Security*) cifra y autentica paquetes IP, siendo un estándar habitual en redes privadas virtuales sitio a sitio."
+  },
+  {
+    "id": 76,
+    "pregunta": "¿Qué tecnología de código abierto implementa soluciones VPN apoyándose en `SSL/TLS` para conectar de forma segura a teletrabajadores con la red corporativa?",
+    "opciones": [
+      "`OpenVPN`",
+      "`TFTP`",
+      "`HTTP`",
+      "`ICMP`"
+    ],
+    "respuesta_correcta": "`OpenVPN`",
+    "explicacion": "`OpenVPN` es un software libre muy extendido para crear túneles VPN cifrados con `SSL/TLS`."
+  },
+  {
+    "id": 77,
+    "pregunta": "¿Cuál de estos protocolos corresponde a la versión segura de `SMTP` para el envío cifrado de correo electrónico?",
+    "opciones": [
+      "`SMTPS`",
+      "`SFTP`",
+      "`HTTPS`",
+      "`TFTP`"
+    ],
+    "respuesta_correcta": "`SMTPS`",
+    "explicacion": "`SMTPS` añade cifrado `SSL/TLS` al protocolo `SMTP` para proteger los mensajes de correo durante su envío."
+  },
+  {
+    "id": 78,
+    "pregunta": "¿Qué protocolo proporciona transferencia y gestión segura de archivos ejecutándose sobre una conexión `SSH`?",
+    "opciones": [
+      "`SFTP`",
+      "`FTP`",
+      "`HTTP`",
+      "`TFTP`"
+    ],
+    "respuesta_correcta": "`SFTP`",
+    "explicacion": "`SFTP` (*Secure File Transfer Protocol*) opera sobre un túnel `SSH` para transferir y administrar archivos de forma cifrada."
+  },
+  {
+    "id": 79,
+    "pregunta": "¿Por qué resulta recomendable instalar un bloqueador de anuncios y rastreadores como `uBlock Origin` desde el punto de vista de la seguridad?",
+    "opciones": [
+      "Reduce la exposición a *malvertising*, scripts y rastreadores",
+      "Sustituye la necesidad de actualizar el sistema operativo local",
+      "Cifra el tráfico de la red Wi-Fi doméstica mediante `WPA3`",
+      "Genera copias de seguridad automáticas de bases de datos SQL"
+    ],
+    "respuesta_correcta": "Reduce la exposición a *malvertising*, scripts y rastreadores",
+    "explicacion": "Más allá de la comodidad visual, bloquear scripts y publicidad peligrosa protege la privacidad y reduce vectores de *malvertising*."
+  },
+  {
+    "id": 80,
+    "pregunta": "¿Qué diferencia aporta `uBlock Origin` respecto a un bloqueador de anuncios muy básico según los apuntes?",
+    "opciones": [
+      "Aplica filtros amplios contra rastreadores y scripts maliciosos",
+      "Funciona exclusivamente con archivos PDF guardados en el equipo",
+      "Elimina la obligación de usar claves únicas en cada servicio",
+      "Configura reglas automáticas en cortafuegos hardware externos"
+    ],
+    "respuesta_correcta": "Aplica filtros amplios contra rastreadores y scripts maliciosos",
+    "explicacion": "`uBlock Origin` destaca por su filtrado avanzado orientado a la privacidad y a la protección frente a scripts no deseados."
+  },
+  {
+    "id": 81,
+    "pregunta": "¿Qué función cumple una extensión de seguridad como `Malwarebytes Browser Guard`?",
+    "opciones": [
+      "Detectar y bloquear páginas de *phishing* y malware al navegar",
+      "Acelerar el renderizado de gráficos 3D en aplicaciones locales",
+      "Administrar permisos de acceso en servidores de bases de datos",
+      "Programar copias incrementales en discos externos USB"
+    ],
+    "respuesta_correcta": "Detectar y bloquear páginas de *phishing* y malware al navegar",
+    "explicacion": "Este tipo de complementos de seguridad añade una capa preventiva en el navegador alertando y bloqueando dominios maliciosos."
+  },
+  {
+    "id": 82,
+    "pregunta": "Una empresa necesita enviar correos electrónicos confidenciales cifrados de extremo a extremo desde el navegador. ¿Qué complemento real del temario cumple esa función?",
+    "opciones": [
+      "`Mailvelope`",
+      "`Adblock Plus`",
+      "`TinEye`",
+      "`YouTube DataViewer`"
+    ],
+    "respuesta_correcta": "`Mailvelope`",
+    "explicacion": "`Mailvelope` proporciona cifrado de extremo a extremo para correo electrónico de modo que solo emisor y destinatario autorizados puedan leerlo."
+  },
+  {
+    "id": 83,
+    "pregunta": "¿Qué precaución básica debe tomarse antes de instalar cualquier extensión o complemento de seguridad en el navegador?",
+    "opciones": [
+      "Usar fuentes oficiales y revisar valoraciones de usuarios",
+      "Instalar muchas extensiones aunque pidan permisos excesivos",
+      "Desactivar el antivirus para evitar conflictos de lectura",
+      "Descargar instaladores desde enlaces enviados por mensaje SMS"
+    ],
+    "respuesta_correcta": "Usar fuentes oficiales y revisar valoraciones de usuarios",
+    "explicacion": "Los complementos de navegador tienen amplios privilegios sobre la navegación; conviene verificar su procedencia y reputación."
+  },
+  {
+    "id": 84,
+    "pregunta": "Un desarrollador utiliza una extensión de gestor de contraseñas como `Dashlane` o `Bitwarden`. ¿Qué riesgo adicional le ayuda a mitigar?",
+    "opciones": [
+      "Claves débiles o repetidas, mediante bóveda cifrada y generación aleatoria",
+      "Cortes físicos del suministro eléctrico en las oficinas de la empresa",
+      "Sesgos culturales presentes en artículos periodísticos de opinión en línea",
+      "Pérdida de paquetes de red en conexiones Wi-Fi muy congestionadas"
+    ],
+    "respuesta_correcta": "Claves débiles o repetidas, mediante bóveda cifrada y generación aleatoria",
+    "explicacion": "Los gestores facilitan contraseñas robustas y únicas por servicio, además de ofrecer autocompletado seguro y alertas de compromiso."
+  },
+  {
+    "id": 85,
+    "pregunta": "¿Cuál es la finalidad de los *complementos o plugins* en general dentro del software?",
+    "opciones": [
+      "Ampliar funciones de una app sin alterar su núcleo original",
+      "Guardar registros temporales que se borran al apagar el equipo",
+      "Enfriar procesadores físicos en servidores de alto rendimiento",
+      "Sustituir el consentimiento informado exigido en sitios web"
+    ],
+    "respuesta_correcta": "Ampliar funciones de una app sin alterar su núcleo original",
+    "explicacion": "Un *plugin* o complemento extiende de forma modular la funcionalidad de una aplicación base, como los navegadores web."
+  }
+]

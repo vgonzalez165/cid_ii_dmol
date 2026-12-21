@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Qué define principalmente a una *red social* como plataforma digital?",
+    "opciones": [
+      "Entorno para crear perfiles, conectar y compartir contenido",
+      "Servicio local de respaldo que impide la comunicación externa",
+      "Protocolo de red encargado de asignar direcciones IP dinámicas",
+      "Repositorio técnico que solo admite archivos binarios compilados"
+    ],
+    "respuesta_correcta": "Entorno para crear perfiles, conectar y compartir contenido",
+    "explicacion": "Las redes sociales conectan personas y comunidades mediante la interacción y el intercambio de texto, imágenes, vídeos y enlaces."
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Cuál de las seis características clave de las redes sociales representa la *identidad digital* del usuario dentro de la plataforma?",
+    "opciones": [
+      "Los perfiles de usuario",
+      "Los grupos y comunidades",
+      "La interacción social",
+      "Las publicaciones recomendadas"
+    ],
+    "respuesta_correcta": "Los perfiles de usuario",
+    "explicacion": "El perfil reúne la foto, descripción, intereses e información que conforman la identidad digital del usuario en la plataforma."
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Qué característica clave permite a los usuarios controlar quién puede ver su contenido y quién puede contactar o conectar con ellos?",
+    "opciones": [
+      "La privacidad y las configuraciones",
+      "Los perfiles públicos de usuario",
+      "Las conexiones y listas de amigos",
+      "Los grupos y comunidades temáticas"
+    ],
+    "respuesta_correcta": "La privacidad y las configuraciones",
+    "explicacion": "Las opciones de privacidad determinan el alcance de la información compartida y restringen el acceso no deseado."
+  },
+  {
+    "id": 4,
+    "pregunta": "¿Qué función cumplen los *grupos y comunidades* dentro de una red social?",
+    "opciones": [
+      "Ofrecer espacios por intereses para debatir con personas afines",
+      "Cifrar de extremo a extremo todas las publicaciones públicas",
+      "Reemplazar la configuración de privacidad de cada miembro",
+      "Eliminar automáticamente los comentarios tras veinticuatro horas"
+    ],
+    "respuesta_correcta": "Ofrecer espacios por intereses para debatir con personas afines",
+    "explicacion": "Los grupos y comunidades reúnen a usuarios con temáticas comunes para intercambiar contenido y resolver dudas."
+  },
+  {
+    "id": 5,
+    "pregunta": "¿Qué papel desempeña *LinkedIn* dentro del ecosistema de redes sociales descrito en los apuntes?",
+    "opciones": [
+      "Red profesional enfocada en *networking*, artículos y empleo",
+      "Aplicación de vídeo corto y filtros musicales para retos virales",
+      "Plataforma de mensajería efímera exclusiva entre familiares",
+      "Servicio de almacenamiento local sin perfiles ni conexiones"
+    ],
+    "respuesta_correcta": "Red profesional enfocada en *networking*, artículos y empleo",
+    "explicacion": "LinkedIn es la red de referencia para construir una red profesional, compartir logros técnicos y encontrar oportunidades laborales."
+  },
+  {
+    "id": 6,
+    "pregunta": "¿Cuál es la principal seña de identidad de *Telegram* frente a plataformas de vídeo o *microblogging* según la tabla del temario?",
+    "opciones": [
+      "Mensajería directa, grupos y canales para compartir archivos",
+      "Publicación exclusiva de vídeos largos con monetización directa",
+      "Edición de álbumes fotográficos con etiquetado facial obligatorio",
+      "Gestión de currículos laborales y recomendaciones de empleo"
+    ],
+    "respuesta_correcta": "Mensajería directa, grupos y canales para compartir archivos",
+    "explicacion": "Telegram destaca por sus funciones de mensajería, grupos amplios y canales de difusión de información y archivos."
+  },
+  {
+    "id": 7,
+    "pregunta": "¿Qué formato de contenido caracteriza principalmente a *YouTube* en comparación con *TikTok*?",
+    "opciones": [
+      "YouTube prioriza vídeo largo y TikTok vídeos cortos",
+      "YouTube solo admite texto breve y TikTok únicamente audio",
+      "YouTube carece de cuentas y TikTok solo usa correo electrónico",
+      "Ambos prohíben cualquier contenido educativo o de formación"
+    ],
+    "respuesta_correcta": "YouTube prioriza vídeo largo y TikTok vídeos cortos",
+    "explicacion": "Aunque existen formatos cortos en varias redes, la tabla del temario diferencia a YouTube (vídeo largo) frente a TikTok (vídeo corto)."
+  },
+  {
+    "id": 8,
+    "pregunta": "¿Qué tipo de contenido define mejor a *X (Twitter)* dentro de la clasificación de redes sociales?",
+    "opciones": [
+      "Texto breve, hilos, enlaces y conversación pública actual",
+      "Documentación corporativa privada guardada en discos locales",
+      "Vídeos largos de formación sin opciones de respuesta pública",
+      "Catálogos de currículos verificados solo por universidades"
+    ],
+    "respuesta_correcta": "Texto breve, hilos, enlaces y conversación pública actual",
+    "explicacion": "X (Twitter) se caracteriza por su formato de mensajes breves e hilos para seguir noticias, opinar y participar en conversaciones públicas."
+  },
+  {
+    "id": 9,
+    "pregunta": "¿Qué característica define a las *Historias (Stories)* en Instagram?",
+    "opciones": [
+      "Fotos o vídeos efímeros que desaparecen en 24 horas",
+      "Publicaciones permanentes sin ningún control de audiencia",
+      "Archivos ejecutables descargables desde la biografía",
+      "Conversaciones de voz públicas indexables en buscadores"
+    ],
+    "respuesta_correcta": "Fotos o vídeos efímeros que desaparecen en 24 horas",
+    "explicacion": "Las *Stories* se conciben para compartir momentos cotidianos de forma temporal, pudiendo agruparse como *Destacados* si el usuario lo decide."
+  },
+  {
+    "id": 10,
+    "pregunta": "¿Qué es la *ciudadanía digital en las redes sociales*?",
+    "opciones": [
+      "Conducta responsable, segura y ética al interactuar en redes",
+      "Obligación legal de mantener tres perfiles sociales activos",
+      "Trámite administrativo para obtener el DNI en una red pública",
+      "Técnica comercial para ganar seguidores con cuentas falsas"
+    ],
+    "respuesta_correcta": "Conducta responsable, segura y ética al interactuar en redes",
+    "explicacion": "Implica actuar con respeto, proteger la privacidad propia y ajena, contrastar información y cuidar la seguridad y reputación en línea."
+  },
+  {
+    "id": 11,
+    "pregunta": "¿Cuál de estos principios forma parte de los *siete aspectos* de la ciudadanía digital en redes sociales?",
+    "opciones": [
+      "Cuidar la reputación digital personal y profesional",
+      "Compartir rumores polémicos antes de contrastar su origen",
+      "Mantener públicos todos los datos personales del perfil",
+      "Ignorar las normas de respeto bajo un perfil anónimo"
+    ],
+    "respuesta_correcta": "Cuidar la reputación digital personal y profesional",
+    "explicacion": "Todo lo publicado o comentado deja huella y puede influir en la reputación personal y en futuros procesos de selección laboral."
+  },
+  {
+    "id": 12,
+    "pregunta": "¿Qué implica el aspecto de *comportamiento ético y respetuoso* dentro de la ciudadanía digital en redes?",
+    "opciones": [
+      "Promover la empatía y evitar ciberacoso o discurso de odio",
+      "Publicar fotos ajenas sin permiso si son humorísticas",
+      "Organizar descalificaciones coordinadas hacia otras cuentas",
+      "Desactivar todas las opciones de moderación de comentarios"
+    ],
+    "respuesta_correcta": "Promover la empatía y evitar ciberacoso o discurso de odio",
+    "explicacion": "El respeto digital promueve entornos inclusivos, saludables y libres de acoso o violencia verbal."
+  },
+  {
+    "id": 13,
+    "pregunta": "Ante una noticia llamativa en redes sociales, ¿qué exige el principio de *promoción de la veracidad*?",
+    "opciones": [
+      "Verificar la fuente y autenticidad antes de compartirla",
+      "Compartirla al instante si la difundió un contacto cercano",
+      "Creer cualquier noticia que incluya una imagen nítida",
+      "Reenviarla sin comprobar añadiendo una advertencia vaga"
+    ],
+    "respuesta_correcta": "Verificar la fuente y autenticidad antes de compartirla",
+    "explicacion": "La ciudadanía digital implica asumir responsabilidad sobre lo que se amplifica y frenar la propagación de *fake news*."
+  },
+  {
+    "id": 14,
+    "pregunta": "¿Qué persigue el principio de *responsabilidad en la interacción* en plataformas sociales?",
+    "opciones": [
+      "Fomentar debates constructivos y evitar la polarización",
+      "No responder comentarios técnicos para mantener el anonimato",
+      "Borrar cualquier crítica constructiva en perfiles laborales",
+      "Priorizar la cantidad de mensajes sobre la argumentación"
+    ],
+    "respuesta_correcta": "Fomentar debates constructivos y evitar la polarización",
+    "explicacion": "Ser consciente del efecto que tienen nuestros comentarios ayuda a mantener conversaciones productivas y a reducir conflictos estériles."
+  },
+  {
+    "id": 15,
+    "pregunta": "¿Por qué la *educación y orientación* aparece como uno de los pilares de la ciudadanía digital en redes?",
+    "opciones": [
+      "Ayuda a otros, sobre todo menores, a usar redes con seguridad",
+      "Sustituye la necesidad de contraseñas robustas y 2FA",
+      "Permite a las empresas omitir las normas de privacidad",
+      "Obliga a eliminar las funciones de mensajería privada"
+    ],
+    "respuesta_correcta": "Ayuda a otros, sobre todo menores, a usar redes con seguridad",
+    "explicacion": "Compartir pautas de uso responsable y seguridad multiplica la protección colectiva en la comunidad digital."
+  },
+  {
+    "id": 16,
+    "pregunta": "¿Qué riesgo comunicativo aparece frecuentemente en las redes sociales a pesar de facilitar el contacto instantáneo?",
+    "opciones": [
+      "Malentendidos por falta de tono y menos contacto presencial",
+      "Imposibilidad de enviar mensajes hacia otros países",
+      "Bloqueo automático de mensajes que incluyen algún enlace",
+      "Desaparición definitiva del texto en favor del papel"
+    ],
+    "respuesta_correcta": "Malentendidos por falta de tono y menos contacto presencial",
+    "explicacion": "La comunicación digital agiliza el intercambio global, pero la ausencia de gestos y entonación favorece interpretaciones erróneas."
+  },
+  {
+    "id": 17,
+    "pregunta": "¿Cómo han influido las redes sociales en la cultura popular y los movimientos sociales?",
+    "opciones": [
+      "Movilizan audiencias rápido, pero también propagan *fake news*",
+      "Impiden visibilizar causas sociales ajenas a la prensa escrita",
+      "Solo permiten participar a corporaciones y medios clásicos",
+      "Eliminan por completo el riesgo de bulos en campañas globales"
+    ],
+    "respuesta_correcta": "Movilizan audiencias rápido, pero también propagan *fake news*",
+    "explicacion": "Movimientos globales han ganado impulso gracias a las redes, pero esa misma velocidad amplifica también los bulos si no hay pensamiento crítico."
+  },
+  {
+    "id": 18,
+    "pregunta": "¿Qué oportunidades profesionales y económicas ofrecen las redes sociales según el temario?",
+    "opciones": [
+      "Marketing digital, emprendimiento, formación y empleo",
+      "Exención automática del cumplimiento del RGPD europeo",
+      "Eliminación de la competencia comercial en Internet",
+      "Garantía de ingresos pasivos inmediatos sin formación"
+    ],
+    "respuesta_correcta": "Marketing digital, emprendimiento, formación y empleo",
+    "explicacion": "Bien gestionadas, las redes amplían la visibilidad profesional, la formación continua y las oportunidades de negocio."
+  },
+  {
+    "id": 19,
+    "pregunta": "¿Qué efecto negativo puede provocar el uso excesivo o descontrolado de las redes sociales en la *salud mental*?",
+    "opciones": [
+      "Ansiedad, depresión y problemas de baja autoestima",
+      "Mayor concentración sostenida y mejor calidad del sueño",
+      "Menor exposición a comparaciones o contenido negativo",
+      "Reducción automática de la dependencia del móvil"
+    ],
+    "respuesta_correcta": "Ansiedad, depresión y problemas de baja autoestima",
+    "explicacion": "Un consumo excesivo o expuesto a contenidos dañinos afecta al bienestar emocional; se recomienda equilibrar el tiempo en pantalla."
+  },
+  {
+    "id": 20,
+    "pregunta": "¿Qué medida preventiva resulta adecuada para cuidar el bienestar digital frente al *tiempo de pantalla* en redes sociales?",
+    "opciones": [
+      "Fijar límites de uso y equilibrar con vida fuera de línea",
+      "Mantener todas las notificaciones activas por la noche",
+      "Desinstalar las actualizaciones de seguridad del sistema",
+      "Crear varias cuentas públicas para repartir las horas"
+    ],
+    "respuesta_correcta": "Fijar límites de uso y equilibrar con vida fuera de línea",
+    "explicacion": "Los límites conscientes de uso y la selección del contenido seguido ayudan a mantener una relación saludable con las plataformas."
+  },
+  {
+    "id": 21,
+    "pregunta": "¿Qué desafío principal plantea la recopilación masiva de datos por parte de las grandes plataformas sociales?",
+    "opciones": [
+      "Segmentación publicitaria y riesgos para la privacidad",
+      "Incapacidad técnica para guardar más de mil perfiles",
+      "Prohibición de ajustar preferencias de privacidad",
+      "Ausencia total de algoritmos en los *feeds* actuales"
+    ],
+    "respuesta_correcta": "Segmentación publicitaria y riesgos para la privacidad",
+    "explicacion": "Conocer cómo se recogen, almacenan y explotan los datos personales es esencial para tomar decisiones informadas sobre privacidad."
+  },
+  {
+    "id": 22,
+    "pregunta": "¿Qué diferencia a un *feed algorítmico* (como *Para ti* en TikTok o *Explorar* en Instagram) de un *feed* de cuentas seguidas (*Siguiendo*)?",
+    "opciones": [
+      "El algorítmico recomienda según interacciones; *Siguiendo* muestra cuentas elegidas",
+      "El algorítmico solo muestra contactos aprobados y *Siguiendo* anuncios pagados",
+      "Ambos ordenan las publicaciones de manera estrictamente alfabética siempre",
+      "El algorítmico nunca utiliza el historial previo del usuario para recomendar"
+    ],
+    "respuesta_correcta": "El algorítmico recomienda según interacciones; *Siguiendo* muestra cuentas elegidas",
+    "explicacion": "Los algoritmos de recomendación priorizan retención e interés estimado a partir del historial de visualización, «me gusta» y cuentas seguidas."
+  },
+  {
+    "id": 23,
+    "pregunta": "¿Cómo se ajusta continuamente un algoritmo de recomendación de contenido en una red social?",
+    "opciones": [
+      "Analizando vídeos vistos, reacciones y cuentas seguidas",
+      "Consultando el horario comercial del proveedor de Internet",
+      "Leyendo solo la dirección física introducida al registrarse",
+      "Mediante una votación manual diaria entre los contactos"
+    ],
+    "respuesta_correcta": "Analizando vídeos vistos, reacciones y cuentas seguidas",
+    "explicacion": "Cuanto más se usa la plataforma, más señales recibe el algoritmo para afinar qué contenidos muestra."
+  },
+  {
+    "id": 24,
+    "pregunta": "¿Qué implica configurar una cuenta de red social como *privada* en lugar de *pública*?",
+    "opciones": [
+      "Solo los seguidores aprobados pueden ver las publicaciones",
+      "Los mensajes directos quedan fuera de las normas de la app",
+      "Desaparece cualquier riesgo posible para la privacidad",
+      "La plataforma deja de registrar datos de interacción"
+    ],
+    "respuesta_correcta": "Solo los seguidores aprobados pueden ver las publicaciones",
+    "explicacion": "La cuenta privada restringe el acceso a seguidores autorizados, aunque conviene seguir siendo selectivo con lo que se publica."
+  },
+  {
+    "id": 25,
+    "pregunta": "¿Por qué sigue siendo arriesgado publicar fotografías detalladas de rutinas diarias y ubicaciones frecuentes aunque la cuenta sea privada?",
+    "opciones": [
+      "Porque contactos o filtraciones pueden exponer hábitos y movimientos",
+      "Porque la cuenta privada publica automáticamente todo en buscadores",
+      "Porque añadir ubicaciones desactiva la autenticación de dos factores",
+      "Porque bloquea el cambio de contraseña durante un mes completo"
+    ],
+    "respuesta_correcta": "Porque contactos o filtraciones pueden exponer hábitos y movimientos",
+    "explicacion": "La privacidad real depende tanto de la visibilidad del perfil como de la prudencia con la información sensible que se comparte."
+  },
+  {
+    "id": 26,
+    "pregunta": "¿Qué riesgo concreto conlleva mantener activada la *geolocalización en tiempo real* en publicaciones e historias?",
+    "opciones": [
+      "Revelar ubicación exacta y rutinas, facilitando acoso o robos",
+      "Reducir la calidad de las imágenes enviadas por privado",
+      "Desactivar el control de etiquetas en fotos anteriores",
+      "Impedir la conexión a redes Wi-Fi protegidas con `WPA2`"
+    ],
+    "respuesta_correcta": "Revelar ubicación exacta y rutinas, facilitando acoso o robos",
+    "explicacion": "Publicar la ubicación exacta mientras se está fuera de casa o se realiza una actividad habitual compromete la seguridad física y la privacidad."
+  },
+  {
+    "id": 27,
+    "pregunta": "¿Para qué sirve el *ajuste de audiencia* en una publicación o álbum individual?",
+    "opciones": [
+      "Elegir quién puede verlo (público, contactos, lista o solo yo)",
+      "Cifrar el disco duro del equipo desde el que se sube la foto",
+      "Ocultar el nombre de usuario a los administradores de la app",
+      "Bloquear la publicidad personalizada en otras aplicaciones"
+    ],
+    "respuesta_correcta": "Elegir quién puede verlo (público, contactos, lista o solo yo)",
+    "explicacion": "Controlar la audiencia permite compartir información personal solo con el grupo adecuado en cada ocasión."
+  },
+  {
+    "id": 28,
+    "pregunta": "¿Qué permite hacer la función de *revisión o aprobación de etiquetas* en una red social?",
+    "opciones": [
+      "Aprobar o rechazar etiquetas antes de mostrarlas en tu perfil",
+      "Impedir que cualquier usuario vea su perfil desde el móvil",
+      "Ocultar los *hashtags* empleados en campañas comerciales",
+      "Cifrar de extremo a extremo todos los comentarios públicos"
+    ],
+    "respuesta_correcta": "Aprobar o rechazar etiquetas antes de mostrarlas en tu perfil",
+    "explicacion": "Aprobar etiquetas manualmente evita que fotos o contenidos no deseados queden vinculados públicamente a tu identidad digital sin tu control."
+  },
+  {
+    "id": 29,
+    "pregunta": "¿Qué buena práctica ética debe seguirse antes de etiquetar a otra persona en una fotografía?",
+    "opciones": [
+      "Pedir su consentimiento y comprobar si la foto es apropiada",
+      "Etiquetarla sin preguntar para aumentar el alcance orgánico",
+      "Añadir su dirección y teléfono junto a la propia etiqueta",
+      "Etiquetar perfiles desconocidos para impulsar el algoritmo"
+    ],
+    "respuesta_correcta": "Pedir su consentimiento y comprobar si la foto es apropiada",
+    "explicacion": "Respetar la privacidad y la reputación digital de terceros exige pedir permiso antes de vincular su identidad a una publicación."
+  },
+  {
+    "id": 30,
+    "pregunta": "¿Qué diferencia principal existe entre *restringir* y *bloquear* a un usuario en una red social como Instagram?",
+    "opciones": [
+      "Restringir limita sin avisar; bloquear impide ver e interactuar",
+      "Restringir borra la cuenta ajena y bloquear oculta historias",
+      "Bloquear permite mensajes directos y restringir los cifra",
+      "Son idénticos y solo cambia el nombre según el país"
+    ],
+    "respuesta_correcta": "Restringir limita sin avisar; bloquear impide ver e interactuar",
+    "explicacion": "La restricción es una herramienta discreta para gestionar interacciones molestas sin alertar al otro usuario; el bloqueo corta la visibilidad y el contacto."
+  },
+  {
+    "id": 31,
+    "pregunta": "¿Qué utilidad ofrecen los *filtros de comentarios* en los ajustes de privacidad de una cuenta?",
+    "opciones": [
+      "Bloquear palabras o comentarios ofensivos automáticamente",
+      "Impedir editar la descripción de publicaciones propias",
+      "Verificar legalmente la identidad de cada comentarista",
+      "Convertir comentarios públicos en chats cifrados E2E"
+    ],
+    "respuesta_correcta": "Bloquear palabras o comentarios ofensivos automáticamente",
+    "explicacion": "Filtrar palabras clave y limitar quién puede comentar ayuda a prevenir acoso, *spam* y discursos dañinos en el perfil."
+  },
+  {
+    "id": 32,
+    "pregunta": "¿Qué medida de privacidad adicional permiten las plataformas de vídeo corto respecto a la reutilización del contenido propio?",
+    "opciones": [
+      "Controlar quién descarga vídeos o hace *Duet*/*Stitch*",
+      "Permitir que desconocidos editen el vídeo sin rastro",
+      "Sustituir contraseñas de acceso por *hashtags* públicos",
+      "Desactivar HTTPS al reproducir vídeos desde el móvil"
+    ],
+    "respuesta_correcta": "Controlar quién descarga vídeos o hace *Duet*/*Stitch*",
+    "explicacion": "Limitar descargas y colaboraciones evita el uso indebido o la redistribución no deseada del contenido audiovisual."
+  },
+  {
+    "id": 33,
+    "pregunta": "¿Por qué conviene limitar quién puede encontrarnos mediante nuestro *número de teléfono* en los ajustes de privacidad?",
+    "opciones": [
+      "Evitar que terceros vinculen el perfil a nuestro número",
+      "Impedir llamadas de voz convencionales del operador",
+      "Bloquear los códigos temporales de verificación en dos pasos",
+      "Borrar el historial de búsquedas del navegador móvil"
+    ],
+    "respuesta_correcta": "Evitar que terceros vinculen el perfil a nuestro número",
+    "explicacion": "Reducir la capacidad de descubrimiento por teléfono protege frente a exposición no deseada y campañas de *smishing* o acoso."
+  },
+  {
+    "id": 34,
+    "pregunta": "¿Por qué es una buena práctica revisar periódicamente las *aplicaciones y sitios web de terceros* conectados a una cuenta de red social?",
+    "opciones": [
+      "Para revocar accesos innecesarios y reducir exposición",
+      "Para acelerar la carga de vídeos en alta definición",
+      "Para omitir la contraseña al cambiar de dispositivo",
+      "Para permitir publicaciones automáticas sin permiso"
+    ],
+    "respuesta_correcta": "Para revocar accesos innecesarios y reducir exposición",
+    "explicacion": "Los permisos concedidos a terceros amplían la superficie de exposición; conviene auditarlos y revocar los innecesarios."
+  },
+  {
+    "id": 35,
+    "pregunta": "¿Qué función cumple revisar periódicamente la *actividad de inicio de sesión* de una cuenta social?",
+    "opciones": [
+      "Detectar accesos o sesiones desconocidas y cerrarlas",
+      "Ver qué contactos hicieron capturas sin conexión",
+      "Aumentar la visibilidad orgánica en el algoritmo",
+      "Eliminar la necesidad de contraseñas largas y únicas"
+    ],
+    "respuesta_correcta": "Detectar accesos o sesiones desconocidas y cerrarlas",
+    "explicacion": "Controlar la actividad reciente permite reaccionar pronto ante un posible compromiso de credenciales."
+  },
+  {
+    "id": 36,
+    "pregunta": "¿Qué debe hacerse periódicamente con la privacidad de las *publicaciones antiguas* en un perfil?",
+    "opciones": [
+      "Revisar y ajustar su visibilidad según las preferencias actuales",
+      "Dejarlas siempre públicas para mejorar la transparencia laboral",
+      "Volver a compartirlas con todos los contactos cada trimestre",
+      "Sustituirlas por enlaces externos de páginas no verificadas"
+    ],
+    "respuesta_correcta": "Revisar y ajustar su visibilidad según las preferencias actuales",
+    "explicacion": "Las auditorías periódicas del historial publicado evitan riesgos sobre la huella y la reputación digital a largo plazo."
+  },
+  {
+    "id": 37,
+    "pregunta": "¿Qué recomendación es imprescindible al descargar e instalar una aplicación de red social en un dispositivo móvil?",
+    "opciones": [
+      "Descargarla solo desde `App Store` o `Google Play`",
+      "Obtener instaladores desde foros externos no oficiales",
+      "Usar archivos enviados por correo desde desconocidos",
+      "Desactivar actualizaciones para fijar la primera versión"
+    ],
+    "respuesta_correcta": "Descargarla solo desde `App Store` o `Google Play`",
+    "explicacion": "Las tiendas oficiales reducen drásticamente el riesgo de instalar *fake apps* diseñadas para robar credenciales o introducir malware."
+  },
+  {
+    "id": 38,
+    "pregunta": "¿Qué medida de seguridad añade una capa esencial de protección al iniciar sesión en cualquier red social incluso si alguien obtiene la contraseña?",
+    "opciones": [
+      "Activar la autenticación de dos factores (`2FA`)",
+      "Completar la biografía con datos personales reales",
+      "Desactivar los filtros de comentarios del perfil",
+      "Conectar la cuenta a aplicaciones de terceros"
+    ],
+    "respuesta_correcta": "Activar la autenticación de dos factores (`2FA`)",
+    "explicacion": "La `2FA` requiere una segunda prueba de identidad (código temporal o app autenticadora) además de la contraseña."
+  },
+  {
+    "id": 39,
+    "pregunta": "¿Qué conjunto de señales debe hacer sospechar un intento de *phishing* dentro de una red social?",
+    "opciones": [
+      "URL extrañas, urgencia por datos y ofertas irreales",
+      "Cuentas verificadas con historial coherente y real",
+      "Avisos internos dentro de los ajustes de seguridad",
+      "Consultas públicas sin petición de claves ni dinero"
+    ],
+    "respuesta_correcta": "URL extrañas, urgencia por datos y ofertas irreales",
+    "explicacion": "Detectar la urgencia artificial, los errores formales y los premios irreales ayuda a evitar fraudes y robos de cuenta."
+  },
+  {
+    "id": 40,
+    "pregunta": "¿Cómo se debe comprobar la autenticidad de una página o perfil sospechoso antes de interactuar o aportar datos?",
+    "opciones": [
+      "Revisando antigüedad, seguidores y verificación oficial",
+      "Pulsando en todos los enlaces de su biografía externa",
+      "Enviando un código de verificación por mensaje directo",
+      "Confiando en ella solo por llevar un logotipo conocido"
+    ],
+    "respuesta_correcta": "Revisando antigüedad, seguidores y verificación oficial",
+    "explicacion": "Los perfiles fraudulentos suelen ser recientes, imitar logotipos oficiales y carecer de historial coherente."
+  },
+  {
+    "id": 41,
+    "pregunta": "¿Cuál es la actitud correcta si un usuario recibe un mensaje privado de un conocido con un enlace extraño y un texto alarmista?",
+    "opciones": [
+      "No pulsar y confirmar por otro canal si su cuenta fue hackeada",
+      "Abrir el enlace enseguida antes de que deje de funcionar",
+      "Reenviarlo a otros grupos para consultar si es seguro",
+      "Iniciar sesión si la web usa un logotipo parecido"
+    ],
+    "respuesta_correcta": "No pulsar y confirmar por otro canal si su cuenta fue hackeada",
+    "explicacion": "Una táctica habitual en redes es usar cuentas secuestradas para propagar enlaces de *phishing* entre sus propios contactos."
+  },
+  {
+    "id": 42,
+    "pregunta": "¿Qué dato es especialmente recomendable evitar al elegir el correo o la información de registro y perfil en una red social?",
+    "opciones": [
+      "Datos sensibles o demasiado identificables en el perfil",
+      "Contraseñas largas con letras, números y símbolos",
+      "Un correo seguro al que solo acceda el propio titular",
+      "Mantener actualizada la aplicación tras registrarse"
+    ],
+    "respuesta_correcta": "Datos sensibles o demasiado identificables en el perfil",
+    "explicacion": "Minimizar los datos personales expuestos reduce el impacto en caso de filtración o intento de suplantación."
+  },
+  {
+    "id": 43,
+    "pregunta": "¿Qué distingue a las *conversaciones secretas* con cifrado de extremo a extremo frente a un mensaje privado estándar sin cifrado E2E en plataformas como Messenger?",
+    "opciones": [
+      "En E2E solo los participantes pueden leer los mensajes",
+      "En las secretas cualquier amigo lee el historial",
+      "Los mensajes estándar admiten únicamente texto plano",
+      "El cifrado E2E convierte el chat en un foro abierto"
+    ],
+    "respuesta_correcta": "En E2E solo los participantes pueden leer los mensajes",
+    "explicacion": "Aunque los mensajes privados no son visibles para otros usuarios, solo el cifrado E2E impide técnicamente su lectura fuera de los dispositivos participantes."
+  },
+  {
+    "id": 44,
+    "pregunta": "¿Cuándo es más apropiado recurrir a un *mensaje directo (DM)* en lugar de una publicación abierta en redes sociales?",
+    "opciones": [
+      "Al tratar asuntos privados o con datos personales",
+      "Al buscar alcance viral en un movimiento global",
+      "Al difundir un artículo abierto para buscadores",
+      "Al enviar datos bancarios a desconocidos de un sorteo"
+    ],
+    "respuesta_correcta": "Al tratar asuntos privados o con datos personales",
+    "explicacion": "Los mensajes directos reservan el intercambio a los participantes implicados, evitando exposición pública innecesaria."
+  },
+  {
+    "id": 45,
+    "pregunta": "¿Por qué es importante mantener *actualizadas* las aplicaciones de redes sociales en móviles y ordenadores?",
+    "opciones": [
+      "Aplican parches de seguridad y mejoras de privacidad",
+      "Impiden que otros usuarios comenten nuevas entradas",
+      "Desactivan por completo la recomendación algorítmica",
+      "Eliminan la utilidad de la verificación en dos pasos"
+    ],
+    "respuesta_correcta": "Aplican parches de seguridad y mejoras de privacidad",
+    "explicacion": "Las versiones antiguas pueden conservar fallos de seguridad conocidos o carecer de controles de privacidad recientes."
+  },
+  {
+    "id": 46,
+    "pregunta": "En la gestión profesional de redes sociales, ¿en qué consiste la *programación* de publicaciones (con herramientas como `Hootsuite` o `Buffer`)?",
+    "opciones": [
+      "Redactar y calendarizar mensajes para publicación futura",
+      "Auditar el código fuente del navegador del administrador",
+      "Cifrar las contraseñas maestras de todo el departamento",
+      "Eliminar cuentas inactivas mediante reportes automáticos"
+    ],
+    "respuesta_correcta": "Redactar y calendarizar mensajes para publicación futura",
+    "explicacion": "La programación planifica la cadencia de publicación para sostener una presencia constante y ordenada."
+  },
+  {
+    "id": 47,
+    "pregunta": "¿Qué actividad corresponde a la *monitorización de interacciones* en la gestión de un perfil profesional?",
+    "opciones": [
+      "Seguir menciones, respuestas y reacciones para atenderlas",
+      "Diseñar campañas simuladas de *phishing* contra terceros",
+      "Configurar túneles `IPsec` en el router de la oficina",
+      "Escribir y calendarizar envíos para el próximo trimestre"
+    ],
+    "respuesta_correcta": "Seguir menciones, respuestas y reacciones para atenderlas",
+    "explicacion": "La monitorización permite detectar conversaciones relevantes, incidencias o dudas y mantener una respuesta ágil."
+  },
+  {
+    "id": 48,
+    "pregunta": "¿Qué diferencia al *análisis de rendimiento* respecto a la programación de publicaciones en redes sociales?",
+    "opciones": [
+      "Mide impresiones, interacción, clics y conversiones",
+      "Se utiliza únicamente para crear contraseñas fuertes",
+      "Calendariza mensajes y borra publicaciones antiguas",
+      "Equivale a activar la autenticación de dos factores"
+    ],
+    "respuesta_correcta": "Mide impresiones, interacción, clics y conversiones",
+    "explicacion": "Mientras la programación calendariza envíos, la analítica aporta datos objetivos sobre el alcance y el impacto de cada publicación."
+  },
+  {
+    "id": 49,
+    "pregunta": "Una desarrolladora quiere evaluar si sus publicaciones técnicas en redes atraen visitas reales hacia su porfolio web. ¿Qué tipo de herramienta le resulta más útil?",
+    "opciones": [
+      "Analítica nativa de la red y analítica web de tráfico",
+      "Una aplicación de *quishing* para generar códigos QR",
+      "Una extensión para desactivar el segundo factor `2FA`",
+      "Una utilidad para ocultar la resolución del monitor"
+    ],
+    "respuesta_correcta": "Analítica nativa de la red y analítica web de tráfico",
+    "explicacion": "La combinación de analítica nativa de la red y analítica web permite conocer qué publicaciones generan tráfico y conversiones."
+  },
+  {
+    "id": 50,
+    "pregunta": "¿Qué se debe hacer si se detectan fotos o publicaciones de terceros que vulneran nuestros derechos de privacidad en una red social?",
+    "opciones": [
+      "Reportar el contenido por los canales oficiales de la app",
+      "Publicar los datos personales del autor como respuesta",
+      "Poner las claves propias en comentarios como prueba",
+      "Hacer pública toda la cuenta para difundir la queja"
+    ],
+    "respuesta_correcta": "Reportar el contenido por los canales oficiales de la app",
+    "explicacion": "Los mecanismos de reporte y denuncia permiten activar la revisión por parte de la plataforma conforme a sus normas y a la normativa de privacidad."
+  }
+]

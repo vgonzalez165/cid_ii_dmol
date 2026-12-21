@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Cuál es la diferencia principal entre el *acceso digital* y la *alfabetización digital*?",
+    "opciones": [
+      "El acceso digital se refiere a la disponibilidad de dispositivos y conexión a Internet, mientras que la alfabetización digital abarca su uso crítico y seguro",
+      "El acceso digital solo afecta a empresas; la alfabetización digital se limita a educación primaria",
+      "El acceso digital implica programar apps web; la alfabetización digital equivale solo a leer PDF",
+      "El acceso digital garantiza protección ante fraudes; la alfabetización solo cubre el hardware"
+    ],
+    "respuesta_correcta": "El acceso digital se refiere a la disponibilidad de dispositivos y conexión a Internet, mientras que la alfabetización digital abarca su uso crítico y seguro",
+    "explicacion": "El acceso digital proporciona la infraestructura necesaria (dispositivos y conectividad), pero la alfabetización digital implica comprender, evaluar críticamente y emplear las TIC de forma segura y responsable."
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Qué consecuencia NO se corresponde con un bajo nivel de alfabetización digital en la sociedad actual?",
+    "opciones": [
+      "Mayor capacidad para detectar campañas de desinformación, noticias falsas y fraudes electrónicos en línea",
+      "Dificultades para acceder a determinadas oportunidades laborales, formativas y administrativas en Internet",
+      "Mayor exposición a riesgos como la desprotección de datos personales y el fraude digital cotidiano",
+      "Limitaciones en la participación social y en el aprovechamiento de los servicios digitales disponibles"
+    ],
+    "respuesta_correcta": "Mayor capacidad para detectar campañas de desinformación, noticias falsas y fraudes electrónicos en línea",
+    "explicacion": "Las personas con baja alfabetización digital sufren exclusión laboral, educativa y social, y resultan más vulnerables al fraude, a la desinformación y a la pérdida de privacidad."
+  },
+  {
+    "id": 3,
+    "pregunta": "Según los fundamentos de la alfabetización digital, ¿cuál de los siguientes conjuntos reúne habilidades digitales esenciales en la actualidad?",
+    "opciones": [
+      "Evaluar la veracidad de la información, proteger la privacidad y resolver problemas tecnológicos básicos",
+      "Ensamblar servidores físicos, diseñar circuitos, traducir manuales y gestionar nóminas",
+      "Usar redes sin privacidad, reutilizar claves cortas y desactivar alertas del navegador",
+      "Evitar herramientas colaborativas en la nube y buscar información solo en papel impreso"
+    ],
+    "respuesta_correcta": "Evaluar la veracidad de la información, proteger la privacidad y resolver problemas tecnológicos básicos",
+    "explicacion": "La alfabetización digital actual trasciende el simple manejo mecánico: exige buscar y contrastar información, cuidar la privacidad, comunicarse adecuadamente y resolver incidencias básicas."
+  },
+  {
+    "id": 4,
+    "pregunta": "¿Qué afirmación describe correctamente el alcance de la alfabetización digital respecto al hardware y al software?",
+    "opciones": [
+      "Comprende tanto el hardware como el software, incluidos dispositivos, sistemas operativos y navegadores",
+      "Se limita solo al correo electrónico y a los procesadores de texto en la nube",
+      "Excluye hardware y software para centrarse únicamente en aspectos éticos y legales",
+      "Abarca solo el desarrollo de escritorio, dejando fuera móviles y tabletas"
+    ],
+    "respuesta_correcta": "Comprende tanto el hardware como el software, incluidos dispositivos, sistemas operativos y navegadores",
+    "explicacion": "La alfabetización digital integra la comprensión de dispositivos físicos (hardware) y programas (software), junto con el uso crítico y seguro de la información."
+  },
+  {
+    "id": 5,
+    "pregunta": "Dentro de los bloques de contenidos habituales de la alfabetización digital, ¿qué estudia el bloque de *Navegación en Internet*?",
+    "opciones": [
+      "Realizar búsquedas efectivas, evaluar la credibilidad de fuentes y comprender la estructura de URL",
+      "Crear cuentas de correo, aplicar netiqueta y configurar herramientas de videoconferencia",
+      "Elaborar presupuestos financieros, retocar fotos por capas y diseñar diapositivas",
+      "Diseñar redes neuronales, programar en Python y desplegar cuadros de mando BI"
+    ],
+    "respuesta_correcta": "Realizar búsquedas efectivas, evaluar la credibilidad de fuentes y comprender la estructura de URL",
+    "explicacion": "El bloque de navegación en Internet cubre el uso de navegadores, la búsqueda eficaz, el análisis de URL y la valoración crítica de la fiabilidad de las fuentes."
+  },
+  {
+    "id": 6,
+    "pregunta": "¿Qué concepto se encuadra directamente en el bloque de *Correo electrónico y comunicación digital*?",
+    "opciones": [
+      "La aplicación de la *netiqueta* en la mensajería y las videoconferencias",
+      "La identificación de correos de *phishing* mediante software antivirus actualizado",
+      "El análisis de datos masivos con herramientas profesionales de visualización empresarial",
+      "La comprensión de licencias de propiedad intelectual para proyectos de código abierto"
+    ],
+    "respuesta_correcta": "La aplicación de la *netiqueta* en la mensajería y las videoconferencias",
+    "explicacion": "El bloque de comunicación digital incluye configurar y usar el correo electrónico, la mensajería y las videoconferencias respetando las normas de etiqueta digital (*netiqueta*)."
+  },
+  {
+    "id": 7,
+    "pregunta": "¿Qué contenido corresponde al bloque de *Habilidades avanzadas* dentro de un programa de alfabetización digital?",
+    "opciones": [
+      "Programación básica, diseño web, análisis de datos y conceptos de IA",
+      "Encender el ordenador, gestionar carpetas y manejar el ratón y el teclado",
+      "Crear cuentas en redes sociales y ajustar la privacidad del perfil personal",
+      "Redactar documentos sencillos y ordenar la bandeja de entrada del correo"
+    ],
+    "respuesta_correcta": "Programación básica, diseño web, análisis de datos y conceptos de IA",
+    "explicacion": "Las habilidades avanzadas engloban capacidades técnicas más especializadas, como programación, creación de sitios web, analítica de datos e introducción a la IA."
+  },
+  {
+    "id": 8,
+    "pregunta": "¿Cuál de los siguientes ejemplos pertenece al bloque de *Ética y ciudadanía digital*?",
+    "opciones": [
+      "Comprender derechos y responsabilidades digitales y combatir el ciberacoso",
+      "Aplicar fórmulas de promedio en una hoja de cálculo para gestionar un inventario básico",
+      "Configurar un cliente de correo corporativo con filtros automáticos y etiquetas de color",
+      "Comparar la velocidad de distintos navegadores web en diferentes sistemas operativos actuales"
+    ],
+    "respuesta_correcta": "Comprender derechos y responsabilidades digitales y combatir el ciberacoso",
+    "explicacion": "Ética y ciudadanía digital aborda el respeto, la responsabilidad en línea, la prevención del ciberacoso y el fomento de comportamientos positivos en Internet."
+  },
+  {
+    "id": 9,
+    "pregunta": "¿Qué diferencia a la *competencia digital* del mero dominio instrumental de un ordenador o un teléfono inteligente?",
+    "opciones": [
+      "Integra comprensión crítica, evaluación de información, seguridad y comportamiento ético",
+      "Sustituye las herramientas técnicas por el estudio jurídico de las telecomunicaciones",
+      "Se mide solo por la velocidad de mecanografía y las apps instaladas en el equipo",
+      "Solo se exige en cargos directivos y no aporta valor en la participación ciudadana"
+    ],
+    "respuesta_correcta": "Integra comprensión crítica, evaluación de información, seguridad y comportamiento ético",
+    "explicacion": "La competencia digital combina destrezas técnicas con pensamiento crítico, gestión de la seguridad y ética para desenvolverse en el trabajo, la educación y la ciudadanía."
+  },
+  {
+    "id": 10,
+    "pregunta": "¿Por qué resulta determinante la competencia digital para la empleabilidad en el mercado laboral actual?",
+    "opciones": [
+      "Porque la digitalización exige habilidades técnicas, análisis de datos, trabajo remoto y adaptación continua",
+      "Porque las empresas han eliminado la comunicación en la selección de personal",
+      "Porque permite trabajar sin volver a actualizarse tras finalizar los estudios",
+      "Porque solo se valora en puestos dedicados a vender hardware informático"
+    ],
+    "respuesta_correcta": "Porque la digitalización exige habilidades técnicas, análisis de datos, trabajo remoto y adaptación continua",
+    "explicacion": "Los empleadores buscan tanto destrezas técnicas específicas (software de gestión, datos) como adaptación al cambio, trabajo remoto y comunicación digital eficaz."
+  },
+  {
+    "id": 11,
+    "pregunta": "Una empresa reserva dos horas semanales dentro de la jornada laboral para que sus empleados mejoren sus habilidades tecnológicas. ¿Qué estrategia está aplicando?",
+    "opciones": [
+      "Flexibilidad y apoyo",
+      "Mentoría interna",
+      "Incentivos y reconocimientos",
+      "Espacios de innovación"
+    ],
+    "respuesta_correcta": "Flexibilidad y apoyo",
+    "explicacion": "La estrategia de *flexibilidad y apoyo* consiste en proporcionar tiempo dentro del horario laboral dedicado al desarrollo profesional y digital del equipo."
+  },
+  {
+    "id": 12,
+    "pregunta": "Cuando una compañía crea laboratorios internos donde la plantilla puede probar nuevas herramientas sin penalizar el error, ¿qué estrategia de fomento de la competencia digital emplea?",
+    "opciones": [
+      "Espacios para la innovación",
+      "Programas de formación continua",
+      "Incentivos y reconocimientos",
+      "Auditoría de cumplimiento normativo"
+    ],
+    "respuesta_correcta": "Espacios para la innovación",
+    "explicacion": "Los *espacios para la innovación* son entornos seguros diseñados para experimentar con nuevas tecnologías y aprender sin temor a cometer errores."
+  },
+  {
+    "id": 13,
+    "pregunta": "Una desarrolladora senior acompaña a un compañero recién incorporado para mejorar su uso de herramientas colaborativas y flujos de trabajo digitales. ¿Qué estrategia empresarial representa este caso?",
+    "opciones": [
+      "Mentoría interna",
+      "Flexibilidad y apoyo",
+      "Subcontratación tecnológica",
+      "Rotación de puestos"
+    ],
+    "respuesta_correcta": "Mentoría interna",
+    "explicacion": "La *mentoría interna* aprovecha la experiencia de empleados más avanzados para guiar y capacitar a otros colegas dentro de la organización."
+  },
+  {
+    "id": 14,
+    "pregunta": "¿Qué es *DigComp*?",
+    "opciones": [
+      "El Marco Europeo de Competencia Digital para los Ciudadanos, impulsado por la Comisión Europea",
+      "Un certificado obligatorio de programación Java para ciclos de grado superior",
+      "Una norma española sobre delitos informáticos y sanciones de comercio electrónico",
+      "Un estándar de red diseñado solo para centros de procesamiento de datos"
+    ],
+    "respuesta_correcta": "El Marco Europeo de Competencia Digital para los Ciudadanos, impulsado por la Comisión Europea",
+    "explicacion": "*DigComp* proporciona una estructura común en toda Europa para diseñar políticas educativas, programas de formación y evaluación de competencias digitales ciudadanas."
+  },
+  {
+    "id": 15,
+    "pregunta": "¿En qué ámbitos puede emplearse el marco *DigComp* según su propósito oficial?",
+    "opciones": [
+      "En educación, formación profesional, políticas públicas y evaluación laboral",
+      "Exclusivamente para certificar competencias en investigación universitaria",
+      "Únicamente para auditar la ciberseguridad de infraestructuras críticas",
+      "Solo para regular la publicación de apps en tiendas comerciales"
+    ],
+    "respuesta_correcta": "En educación, formación profesional, políticas públicas y evaluación laboral",
+    "explicacion": "DigComp no se restringe al entorno escolar: lo utilizan gobiernos, centros de FP y empresas para planificar formación y evaluar habilidades digitales laborales."
+  },
+  {
+    "id": 16,
+    "pregunta": "¿Cuáles son las cinco áreas clave de competencia que componen el marco *DigComp*?",
+    "opciones": [
+      "Información y alfabetización digital; Comunicación y colaboración; Creación de contenido digital; Seguridad; Resolución de problemas",
+      "Ofimática básica; Redes de área local; Bases de datos relacionales; Desarrollo de aplicaciones móviles; Ciberseguridad ofensiva",
+      "Navegación web; Correo electrónico; Redes sociales corporativas; Comercio electrónico seguro; Administración electrónica ciudadana",
+      "Hardware de sistemas; Sistemas operativos; Programación estructurada; Legislación digital europea; Sostenibilidad empresarial"
+    ],
+    "respuesta_correcta": "Información y alfabetización digital; Comunicación y colaboración; Creación de contenido digital; Seguridad; Resolución de problemas",
+    "explicacion": "Las cinco áreas clave de DigComp son Información y alfabetización digital, Comunicación y colaboración, Creación de contenido digital, Seguridad y Resolución de problemas."
+  },
+  {
+    "id": 17,
+    "pregunta": "Dentro del área 1 de DigComp (*Información y alfabetización digital*), ¿qué subcompetencias exactas se incluyen?",
+    "opciones": [
+      "Navegar, buscar y filtrar; evaluar; y gestionar datos, información y contenidos digitales",
+      "Interactuar, compartir información, colaborar en equipo y gestionar la identidad digital",
+      "Desarrollar contenido original, reelaborarlo, gestionar licencias de uso y programar",
+      "Proteger dispositivos, proteger datos personales, cuidar la salud y proteger el entorno"
+    ],
+    "respuesta_correcta": "Navegar, buscar y filtrar; evaluar; y gestionar datos, información y contenidos digitales",
+    "explicacion": "El área 1 agrupa tres subcompetencias: 1.1 Navegar, buscar y filtrar; 1.2 Evaluar datos, información y contenidos; y 1.3 Gestionar datos, información y contenidos digitales."
+  },
+  {
+    "id": 18,
+    "pregunta": "Un analista contrasta dos informes técnicos para determinar cuál es más fiable y reciente antes de tomar una decisión. ¿Qué subcompetencia de DigComp está aplicando?",
+    "opciones": [
+      "1.2 Evaluar datos, información y contenidos digitales",
+      "1.3 Gestionar datos, información y contenidos digitales",
+      "2.6 Gestión de la identidad digital en entornos en línea",
+      "3.2 Integración y reelaboración de contenido digital"
+    ],
+    "respuesta_correcta": "1.2 Evaluar datos, información y contenidos digitales",
+    "explicacion": "Juzgar la relevancia, calidad, validez y fiabilidad de la información encontrada en línea corresponde a la subcompetencia 1.2."
+  },
+  {
+    "id": 19,
+    "pregunta": "Organizar un conjunto de ficheros técnicos en carpetas estructuradas y metadatos para poder recuperarlos con rapidez pertenece a la subcompetencia:",
+    "opciones": [
+      "1.3 Gestionar datos, información y contenidos digitales",
+      "1.1 Navegar, buscar y filtrar datos, información y contenidos digitales",
+      "2.2 Compartir información y contenidos mediante tecnologías digitales",
+      "5.1 Resolución de problemas técnicos en equipos y sistemas"
+    ],
+    "respuesta_correcta": "1.3 Gestionar datos, información y contenidos digitales",
+    "explicacion": "La subcompetencia 1.3 se centra en almacenar, organizar y recuperar datos, información y contenidos en entornos estructurados."
+  },
+  {
+    "id": 20,
+    "pregunta": "¿Cuál de las siguientes subcompetencias NO pertenece al área 2 de DigComp (*Comunicación y colaboración*)?",
+    "opciones": [
+      "Copyright y licencias",
+      "Colaboración a través de las tecnologías digitales",
+      "Comportamiento en la red (*netiqueta*)",
+      "Gestión de la identidad digital"
+    ],
+    "respuesta_correcta": "Copyright y licencias",
+    "explicacion": "*Copyright y licencias* es la subcompetencia 3.3, perteneciente al área *Creación de contenido digital*, no a *Comunicación y colaboración*."
+  },
+  {
+    "id": 21,
+    "pregunta": "Un equipo de desarrollo de 2.º de DAM utiliza una plataforma compartida para editar documentación técnica de forma concurrente y coordinar tareas colectivas. ¿Qué subcompetencia de DigComp refleja principalmente?",
+    "opciones": [
+      "2.4 Colaboración a través de las tecnologías digitales",
+      "2.3 Compromisos de la ciudadanía a través de las tecnologías digitales",
+      "2.5 Comportamiento en la red y normas de *netiqueta*",
+      "4.3 Protección de la salud y el bienestar personal"
+    ],
+    "respuesta_correcta": "2.4 Colaboración a través de las tecnologías digitales",
+    "explicacion": "Participar en actividades colectivas y co-construir recursos mediante herramientas digitales corresponde a la subcompetencia 2.4."
+  },
+  {
+    "id": 22,
+    "pregunta": "¿Qué implica la subcompetencia 2.6 de DigComp (*Gestión de la identidad digital*)?",
+    "opciones": [
+      "Crear y gestionar identidades digitales y proteger la reputación propia y ajena",
+      "Instalar sistemas de detección de intrusiones en una red corporativa",
+      "Escribir código fuente siguiendo principios de arquitectura limpia",
+      "Guardar documentos de texto en copias de seguridad locales cifradas"
+    ],
+    "respuesta_correcta": "Crear y gestionar identidades digitales y proteger la reputación propia y ajena",
+    "explicacion": "La gestión de la identidad digital (2.6) se ocupa de controlar cómo nos proyectamos en entornos digitales y de salvaguardar nuestra reputación y la de terceros."
+  },
+  {
+    "id": 23,
+    "pregunta": "Participar de forma constructiva y respetuosa en asuntos cívicos a través de plataformas digitales, evitando la difusión de rumores falsos y el ciberacoso, se enmarca en:",
+    "opciones": [
+      "2.3 Compromisos de la ciudadanía a través de las tecnologías digitales",
+      "1.1 Navegar, buscar y filtrar datos, información y contenidos digitales",
+      "3.1 Desarrollo de contenido digital en múltiples formatos",
+      "5.3 Uso creativo e innovador de las tecnologías digitales"
+    ],
+    "respuesta_correcta": "2.3 Compromisos de la ciudadanía a través de las tecnologías digitales",
+    "explicacion": "La subcompetencia 2.3 recoge el ejercicio responsable y ético de la ciudadanía digital: respeto, protección de privacidad ajena y participación activa constructiva."
+  },
+  {
+    "id": 24,
+    "pregunta": "¿Qué diferencia a la subcompetencia 2.1 (*Interactuar*) de la subcompetencia 2.2 (*Compartir*) en el área 2 de DigComp?",
+    "opciones": [
+      "Interactuar se centra en comunicarse mediante herramientas digitales, y compartir en intercambiar datos y contenidos",
+      "Interactuar solo funciona en entornos públicos y compartir solo en redes privadas",
+      "Interactuar consiste en programar interfaces y compartir en aplicar licencias libres",
+      "No hay diferencia: ambas se refieren solo a enviar correos con adjuntos"
+    ],
+    "respuesta_correcta": "Interactuar se centra en comunicarse mediante herramientas digitales, y compartir en intercambiar datos y contenidos",
+    "explicacion": "DigComp distingue la comunicación interpersonal efectiva (2.1) del intercambio de datos, recursos y contenidos con terceros mediante vías adecuadas (2.2)."
+  },
+  {
+    "id": 25,
+    "pregunta": "¿A qué área de DigComp pertenece la subcompetencia *Programación* (3.4)?",
+    "opciones": [
+      "3. Creación de contenido digital",
+      "5. Resolución de problemas técnicos",
+      "1. Información y alfabetización digital",
+      "4. Seguridad en entornos digitales"
+    ],
+    "respuesta_correcta": "3. Creación de contenido digital",
+    "explicacion": "En DigComp, *Programación* (3.4) es una de las cuatro subcompetencias del área 3 (*Creación de contenido digital*), junto con desarrollo, integración y licencias."
+  },
+  {
+    "id": 26,
+    "pregunta": "Un desarrollador combina dos librerías gráficas con un vídeo propio y modifica una plantilla existente para generar un nuevo recurso interactivo. ¿Qué subcompetencia de DigComp aplica?",
+    "opciones": [
+      "3.2 Integración y reelaboración de contenido digital",
+      "1.3 Gestionar datos, información y contenidos digitales",
+      "4.1 Protección de dispositivos y sistemas informáticos",
+      "5.4 Identificar lagunas en las competencias digitales propias"
+    ],
+    "respuesta_correcta": "3.2 Integración y reelaboración de contenido digital",
+    "explicacion": "Modificar, mejorar y combinar contenidos digitales existentes para producir nuevos recursos pertenece a la subcompetencia 3.2."
+  },
+  {
+    "id": 27,
+    "pregunta": "Antes de reutilizar un icono encontrado en Internet dentro de una aplicación comercial, un alumno revisa si es *CC BY* o *CC BY-NC*. ¿Qué subcompetencia de DigComp ejerce?",
+    "opciones": [
+      "3.3 Copyright y licencias",
+      "2.5 Comportamiento en la red",
+      "4.2 Protección de datos personales",
+      "5.2 Identificación de necesidades técnicas"
+    ],
+    "respuesta_correcta": "3.3 Copyright y licencias",
+    "explicacion": "Comprender cómo se aplican los derechos de autor y las licencias a los recursos digitales propios y ajenos forma parte de la subcompetencia 3.3."
+  },
+  {
+    "id": 28,
+    "pregunta": "Elaborar desde cero un documento multimedia que combine texto, gráficos e infografías para explicar una arquitectura software corresponde a:",
+    "opciones": [
+      "3.1 Desarrollo de contenido digital",
+      "2.1 Interactuar mediante tecnologías digitales",
+      "1.2 Evaluar datos e información en línea",
+      "4.4 Protección del medio ambiente digital"
+    ],
+    "respuesta_correcta": "3.1 Desarrollo de contenido digital",
+    "explicacion": "La subcompetencia 3.1 abarca la capacidad de crear y editar contenidos digitales originales en distintos formatos."
+  },
+  {
+    "id": 29,
+    "pregunta": "¿Qué cuatro subcompetencias integran el área 4 de DigComp (*Seguridad*)?",
+    "opciones": [
+      "Protección de dispositivos; datos personales y privacidad; salud y bienestar; medio ambiente",
+      "Protección de redes; cifrado asimétrico; auditoría de vulnerabilidades; recuperación ante desastres",
+      "Seguridad física; control de acceso biométrico; copias en cinta; gestión de incidencias TI",
+      "Antivirus actualizado; cortafuegos de red; autenticación multifactor; privacidad en redes sociales"
+    ],
+    "respuesta_correcta": "Protección de dispositivos; datos personales y privacidad; salud y bienestar; medio ambiente",
+    "explicacion": "DigComp aborda la seguridad de forma amplia: dispositivos (4.1), datos y privacidad (4.2), salud física/psicológica (4.3) y sostenibilidad ambiental (4.4)."
+  },
+  {
+    "id": 30,
+    "pregunta": "Adoptar medidas ergonómicas, hacer pausas visuales y evitar el uso compulsivo de pantallas para prevenir fatiga y estrés se corresponde con la subcompetencia:",
+    "opciones": [
+      "4.3 Protección de la salud y el bienestar",
+      "4.4 Protección del medio ambiente y sostenibilidad",
+      "4.2 Protección de datos personales y privacidad",
+      "2.5 Comportamiento en la red y *netiqueta*"
+    ],
+    "respuesta_correcta": "4.3 Protección de la salud y el bienestar",
+    "explicacion": "La subcompetencia 4.3 se refiere a conocer y mitigar los impactos físicos y psicológicos derivados del uso de las tecnologías digitales."
+  },
+  {
+    "id": 31,
+    "pregunta": "Promover el reciclaje de equipos obsoletos y reducir el consumo energético innecesario en servidores y dispositivos encaja en:",
+    "opciones": [
+      "4.4 Protección del medio ambiente",
+      "4.1 Protección de dispositivos digitales",
+      "5.1 Resolución de problemas técnicos",
+      "3.2 Integración de contenido digital"
+    ],
+    "respuesta_correcta": "4.4 Protección del medio ambiente",
+    "explicacion": "La subcompetencia 4.4 contempla el conocimiento del impacto ambiental de la tecnología y la adopción de prácticas digitales sostenibles."
+  },
+  {
+    "id": 32,
+    "pregunta": "Instalar actualizaciones de seguridad y herramientas antimalware para proteger un equipo frente a código malicioso pertenece a la subcompetencia:",
+    "opciones": [
+      "4.1 Protección de dispositivos",
+      "4.2 Protección de datos personales y privacidad",
+      "5.2 Identificación de necesidades tecnológicas",
+      "1.3 Gestionar datos y contenidos digitales"
+    ],
+    "respuesta_correcta": "4.1 Protección de dispositivos",
+    "explicacion": "Mientras la 4.2 se enfoca en los datos personales y la privacidad, la 4.1 cubre la protección de los propios dispositivos frente a malware y riesgos técnicos."
+  },
+  {
+    "id": 33,
+    "pregunta": "En el área 5 de DigComp (*Resolución de problemas*), ¿qué subcompetencia describe la capacidad de evaluar y elegir la herramienta software más adecuada para una necesidad concreta?",
+    "opciones": [
+      "5.2 Identificación de necesidades y respuestas tecnológicas",
+      "5.1 Resolución de problemas técnicos en dispositivos",
+      "5.3 Uso creativo de las tecnologías digitales",
+      "5.4 Identificar lagunas en competencias digitales"
+    ],
+    "respuesta_correcta": "5.2 Identificación de necesidades y respuestas tecnológicas",
+    "explicacion": "La subcompetencia 5.2 implica analizar una necesidad específica, evaluar alternativas y seleccionar la solución tecnológica más apropiada."
+  },
+  {
+    "id": 34,
+    "pregunta": "Un técnico diagnostica y corrige un fallo de conectividad en un equipo para que pueda volver a acceder a la red interna. ¿Qué subcompetencia de DigComp aplica?",
+    "opciones": [
+      "5.1 Resolución de problemas técnicos",
+      "5.2 Identificación de necesidades y respuestas técnicas",
+      "5.3 Uso creativo de las tecnologías digitales",
+      "5.4 Identificar lagunas en las competencias digitales"
+    ],
+    "respuesta_correcta": "5.1 Resolución de problemas técnicos",
+    "explicacion": "La subcompetencia 5.1 aborda la identificación y solución de incidencias y averías técnicas en dispositivos y entornos digitales."
+  },
+  {
+    "id": 35,
+    "pregunta": "Una desarrolladora detecta que necesita mejorar sus destrezas en seguridad web y planifica un itinerario de autoformación continua. ¿Qué subcompetencia refleja?",
+    "opciones": [
+      "5.4 Identificar lagunas en las competencias digitales",
+      "5.1 Resolución de problemas técnicos en sistemas",
+      "3.4 Programación y desarrollo de aplicaciones",
+      "1.2 Evaluar datos, información y contenidos digitales"
+    ],
+    "respuesta_correcta": "5.4 Identificar lagunas en las competencias digitales",
+    "explicacion": "La subcompetencia 5.4 consiste en evaluar las propias carencias digitales y actuar para actualizarse de manera continua."
+  },
+  {
+    "id": 36,
+    "pregunta": "Diseñar un nuevo proceso automatizado que combina sensores IoT y una aplicación móvil para optimizar el consumo energético de una oficina ilustra principalmente:",
+    "opciones": [
+      "5.3 Uso creativo de las tecnologías digitales",
+      "4.1 Protección de dispositivos y equipos físicos",
+      "1.1 Navegar, buscar y filtrar datos en línea",
+      "2.2 Compartir contenidos en entornos digitales"
+    ],
+    "respuesta_correcta": "5.3 Uso creativo de las tecnologías digitales",
+    "explicacion": "El uso creativo (5.3) se refiere a innovar con tecnologías digitales para idear y construir nuevos procesos, productos o servicios."
+  },
+  {
+    "id": 37,
+    "pregunta": "¿Cómo agrupa el temario los niveles de competencia A1–C2 de DigComp en grandes etapas de progresión?",
+    "opciones": [
+      "Tres etapas: Fundación (A1, A2), Intermedia (B1, B2) y Avanzada (C1, C2)",
+      "Dos etapas: Usuario básico (A1–B1) y Administrador de sistemas (B2–C2)",
+      "Cuatro etapas: Inicial, Operativa, Táctica y Directiva empresarial",
+      "Una escala lineal sin agrupaciones basada en los lenguajes conocidos"
+    ],
+    "respuesta_correcta": "Tres etapas: Fundación (A1, A2), Intermedia (B1, B2) y Avanzada (C1, C2)",
+    "explicacion": "Los apuntes estructuran los niveles A1–C2 en tres etapas progresivas: Fundación (A1–A2), Intermedia (B1–B2) y Avanzada (C1–C2)."
+  },
+  {
+    "id": 38,
+    "pregunta": "¿Cuál es la diferencia esencial de autonomía entre los niveles *A1 (Básico)* y *A2 (Elemental)* dentro de la fase Fundación?",
+    "opciones": [
+      "En A1 las tareas sencillas requieren supervisión; en A2 se hacen de forma independiente",
+      "En A1 se resuelven problemas complejos y en A2 se lideran equipos globales",
+      "En A1 se programa en alto nivel y en A2 se despliegan microservicios",
+      "A1 solo aplica a dispositivos móviles y A2 a equipos de sobremesa"
+    ],
+    "respuesta_correcta": "En A1 las tareas sencillas requieren supervisión; en A2 se hacen de forma independiente",
+    "explicacion": "Ambos niveles corresponden a tareas sencillas, pero la clave diferenciadora es la autonomía: supervisión en A1 frente a independencia en A2."
+  },
+  {
+    "id": 39,
+    "pregunta": "¿Cuál de las siguientes acciones ejemplifica un nivel *A1 (Básico)* según el temario?",
+    "opciones": [
+      "Encender el ordenador, hacer búsquedas simples y guardar un documento básico",
+      "Configurar 2FA y colaborar en tiempo real en una hoja compartida",
+      "Usar una VPN y un gestor de contraseñas para varios servicios",
+      "Crear paneles interactivos con SQL y Python para decidir"
+    ],
+    "respuesta_correcta": "Encender el ordenador, hacer búsquedas simples y guardar un documento básico",
+    "explicacion": "Las acciones elementales de manejo del entorno, búsquedas sencillas y guardado básico de documentos se ubican en el nivel A1."
+  },
+  {
+    "id": 40,
+    "pregunta": "Una usuaria elabora presentaciones sencillas con transiciones básicas, instala aplicaciones desde tiendas oficiales y reconoce correos sospechosos de *phishing*. ¿Qué nivel ilustra?",
+    "opciones": [
+      "A2 (Nivel Elemental)",
+      "A1 (Nivel Básico)",
+      "B2 (Nivel Intermedio Alto)",
+      "C1 (Nivel Avanzado)"
+    ],
+    "respuesta_correcta": "A2 (Nivel Elemental)",
+    "explicacion": "El temario sitúa estas tareas cotidianas independientes con nociones básicas de seguridad (como identificar `https://` y *phishing* evidente) en el nivel A2."
+  },
+  {
+    "id": 41,
+    "pregunta": "Gestionar listas de datos con fórmulas y gráficos en una hoja de cálculo, configurar filtros de correo, activar 2FA y participar en videoconferencias compartiendo pantalla corresponde a:",
+    "opciones": [
+      "B1 (Nivel Intermedio)",
+      "A1 (Nivel Básico)",
+      "A2 (Nivel Elemental)",
+      "C2 (Nivel Experto)"
+    ],
+    "respuesta_correcta": "B1 (Nivel Intermedio)",
+    "explicacion": "En el nivel B1 se gestionan tareas y resuelven problemas de manera independiente, incluyendo colaboración en tiempo real y seguridad básica avanzada como 2FA."
+  },
+  {
+    "id": 42,
+    "pregunta": "¿Qué rasgo distingue al nivel *B2 (Intermedio Alto)* frente al *B1 (Intermedio)* según la tabla de progresión del temario?",
+    "opciones": [
+      "Adaptarse rápidamente a nuevos entornos y herramientas como Asana o Trello",
+      "Encender un equipo y hacer búsquedas básicas con supervisión",
+      "Liderar presupuestos TI y dirigir proyectos de *deep learning*",
+      "Evitar gestores de contraseñas, VPN y comunidades técnicas"
+    ],
+    "respuesta_correcta": "Adaptarse rápidamente a nuevos entornos y herramientas como Asana o Trello",
+    "explicacion": "B2 añade dominio de herramientas especializadas, medidas como VPN y gestores de contraseñas, y rápida adaptación a nuevos entornos y flujos de trabajo."
+  },
+  {
+    "id": 43,
+    "pregunta": "Diseñar, desarrollar y desplegar aplicaciones web con *frameworks* modernos, implementar pruebas automatizadas y *CI/CD* o realizar auditorías de vulnerabilidades se clasifica en el temario como:",
+    "opciones": [
+      "C1 (Nivel Avanzado)",
+      "A2 (Nivel Elemental)",
+      "B1 (Nivel Intermedio)",
+      "B2 (Nivel Intermedio Alto)"
+    ],
+    "respuesta_correcta": "C1 (Nivel Avanzado)",
+    "explicacion": "En la clasificación del temario, el nivel C1 agrupa tareas especializadas de análisis de datos, desarrollo con CI/CD, ciberseguridad avanzada y gestión ágil de proyectos TI."
+  },
+  {
+    "id": 44,
+    "pregunta": "¿Qué capacidad define el nivel *C2 (Experto)* en la etapa avanzada descrita en los apuntes?",
+    "opciones": [
+      "Proponer ideas innovadoras y liderar arquitecturas o estrategias TI complejas",
+      "Enviar correos electrónicos con adjuntos desde un cliente web",
+      "Aplicar filtros de correo y crear presentaciones con diapositivas",
+      "Ejecutar tareas guiadas muy simples siguiendo instrucciones"
+    ],
+    "respuesta_correcta": "Proponer ideas innovadoras y liderar arquitecturas o estrategias TI complejas",
+    "explicacion": "El nivel C2 representa la capacidad de innovar, diseñar arquitecturas complejas y liderar procesos e inversiones tecnológicas a escala organizacional."
+  },
+  {
+    "id": 45,
+    "pregunta": "Un desarrollador utiliza SQL y Python para manipular grandes volúmenes de datos y construye un panel interactivo de *Business Intelligence* para apoyar decisiones empresariales. ¿En qué etapa y nivel lo sitúa el temario?",
+    "opciones": [
+      "Etapa Avanzada — C1 (Nivel Avanzado)",
+      "Etapa Fundación — A2 (Nivel Elemental)",
+      "Etapa Intermedia — B1 (Nivel Intermedio)",
+      "Etapa Fundación — A1 (Nivel Básico)"
+    ],
+    "respuesta_correcta": "Etapa Avanzada — C1 (Nivel Avanzado)",
+    "explicacion": "El análisis avanzado de datos con SQL, R o Python y la creación de cuadros de mando interactivos corresponden al nivel C1 dentro de la fase Avanzada."
+  }
+]
